@@ -737,17 +737,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/akasa.com"
  },
  {
-  "slug": "alicetechnologies.com",
-  "name": "ALICE Technologies",
-  "website": "https://alicetechnologies.com",
-  "sector": "AI and developer tools",
-  "country": "USA",
-  "founded": "2015",
-  "one_liner": "ALICE Technologies provides AI-powered construction planning and scheduling software that helps contractors and owners optimize project timelines, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/alicetechnologies.com"
- },
- {
   "slug": "blog.alicetechnologies.com",
   "name": "ALICE Technologies",
   "website": "https://blog.alicetechnologies.com",
@@ -757,6 +746,17 @@
   "one_liner": "ALICE Technologies offers a construction optioneering platform that uses AI to help contractors plan and adjust schedules, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/blog.alicetechnologies.com"
+ },
+ {
+  "slug": "alicetechnologies.com",
+  "name": "ALICE Technologies",
+  "website": "https://alicetechnologies.com",
+  "sector": "AI and developer tools",
+  "country": "USA",
+  "founded": "2015",
+  "one_liner": "ALICE Technologies provides AI-powered construction planning and scheduling software that helps contractors and owners optimize project timelines, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/alicetechnologies.com"
  },
  {
   "slug": "allsides.tech",
@@ -3498,17 +3498,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/alloxentric.com"
  },
  {
-  "slug": "alloy.app",
-  "name": "Alloy",
-  "website": "https://alloy.app",
-  "sector": "AI and developer tools",
-  "country": "Australia",
-  "founded": null,
-  "one_liner": "Alloy develops an artificial intelligence prototyping platform that enables product managers to turn existing software interfaces into interactive prototypes and production code.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/alloy.app"
- },
- {
   "slug": "alloy.com",
   "name": "Alloy",
   "website": "https://alloy.com",
@@ -3518,6 +3507,17 @@
   "one_liner": "Per the company, Alloy provides an AI-powered identity and fraud prevention platform for financial institutions and fintechs.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/alloy.com"
+ },
+ {
+  "slug": "alloy.app",
+  "name": "Alloy",
+  "website": "https://alloy.app",
+  "sector": "AI and developer tools",
+  "country": "Australia",
+  "founded": null,
+  "one_liner": "Alloy develops an artificial intelligence prototyping platform that enables product managers to turn existing software interfaces into interactive prototypes and production code.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/alloy.app"
  },
  {
   "slug": "usealloy.ai",
@@ -6677,17 +6677,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/attotude.com"
  },
  {
-  "slug": "attune.ai",
-  "name": "Attune",
-  "website": "https://attune.ai",
-  "sector": "Health",
-  "country": "United States",
-  "founded": "2025",
-  "one_liner": "Attune provides an agentic voice platform for healthcare that automates patient and member engagement conversations, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/attune.ai"
- },
- {
   "slug": "attunehq.com",
   "name": "Attune",
   "website": "https://attunehq.com",
@@ -6697,6 +6686,17 @@
   "one_liner": "Attune creates compiler and build acceleration tooling designed to speed up software compilation without requiring migration effort, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/attunehq.com"
+ },
+ {
+  "slug": "attune.ai",
+  "name": "Attune",
+  "website": "https://attune.ai",
+  "sector": "Health",
+  "country": "United States",
+  "founded": "2025",
+  "one_liner": "Attune provides an agentic voice platform for healthcare that automates patient and member engagement conversations, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/attune.ai"
  },
  {
   "slug": "attunement.ai",
@@ -9130,17 +9130,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/bindbridge.com"
  },
  {
-  "slug": "bindwell.com",
-  "name": "Bindwell",
-  "website": "https://bindwell.com/en-us",
-  "sector": "Agriculture and food",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Bindwell develops artificial intelligence models and automated wet laboratory systems to accelerate molecular discovery starting with agricultural pesticides, according to the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/bindwell.com"
- },
- {
   "slug": "bindwell.ai",
   "name": "Bindwell",
   "website": "https://bindwell.ai",
@@ -9150,6 +9139,17 @@
   "one_liner": "AI computational discovery platform designing novel biopesticides and crop protection molecules.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/bindwell.ai"
+ },
+ {
+  "slug": "bindwell.com",
+  "name": "Bindwell",
+  "website": "https://bindwell.com/en-us",
+  "sector": "Agriculture and food",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Bindwell develops artificial intelligence models and automated wet laboratory systems to accelerate molecular discovery starting with agricultural pesticides, according to the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/bindwell.com"
  },
  {
   "slug": "binocs.co",
@@ -14036,17 +14036,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/claimer.com"
  },
  {
-  "slug": "clara.com",
-  "name": "Clara",
-  "website": "https://www.clara.com/",
-  "sector": "Finance and insurance",
-  "country": "Mexico",
-  "founded": "2020",
-  "one_liner": "Clara is a spend management platform that provides corporate cards, expense management and AI-powered approval workflows for companies in Latin America and globally.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/clara.com"
- },
- {
   "slug": "askclara.com",
   "name": "Clara",
   "website": "https://askclara.com",
@@ -14056,6 +14045,17 @@
   "one_liner": "AI primary care and longevity clinic that analyzes patient medical records and executes clinical actions under doctor supervision, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/askclara.com"
+ },
+ {
+  "slug": "clara.com",
+  "name": "Clara",
+  "website": "https://www.clara.com/",
+  "sector": "Finance and insurance",
+  "country": "Mexico",
+  "founded": "2020",
+  "one_liner": "Clara is a spend management platform that provides corporate cards, expense management and AI-powered approval workflows for companies in Latin America and globally.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/clara.com"
  },
  {
   "slug": "clarify.ai",
@@ -14454,17 +14454,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/cline.bot"
  },
  {
-  "slug": "clinia.com",
-  "name": "Clinia",
-  "website": "https://clinia.com/",
-  "sector": "Health",
-  "country": "Canada",
-  "founded": "2016",
-  "one_liner": "Clinia provides a healthcare-specific context layer that sits between fragmented patient data and AI agents, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/clinia.com"
- },
- {
   "slug": "clinia.io",
   "name": "Clinia",
   "website": "https://clinia.io/",
@@ -14474,6 +14463,17 @@
   "one_liner": "Clinia automates appointment scheduling, confirmations, and patient conversations over WhatsApp for clinics and hospitals in Brazil.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/clinia.io"
+ },
+ {
+  "slug": "clinia.com",
+  "name": "Clinia",
+  "website": "https://clinia.com/",
+  "sector": "Health",
+  "country": "Canada",
+  "founded": "2016",
+  "one_liner": "Clinia provides a healthcare-specific context layer that sits between fragmented patient data and AI agents, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/clinia.com"
  },
  {
   "slug": "clinikally.com",
@@ -15763,17 +15763,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/concentrate.ai"
  },
  {
-  "slug": "concord.ad",
-  "name": "Concord",
-  "website": "https://concord.ad/",
-  "sector": "Business software",
-  "country": "France",
-  "founded": "2026",
-  "one_liner": "Concord automates media buying campaign execution across advertising platforms, from brief to live campaign",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/concord.ad"
- },
- {
   "slug": "concord.tech",
   "name": "Concord",
   "website": "https://www.concord.tech/",
@@ -15783,6 +15772,17 @@
   "one_liner": "Per the company, Concord provides a unified platform for privacy compliance and customer trust management",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/concord.tech"
+ },
+ {
+  "slug": "concord.ad",
+  "name": "Concord",
+  "website": "https://concord.ad/",
+  "sector": "Business software",
+  "country": "France",
+  "founded": "2026",
+  "one_liner": "Concord automates media buying campaign execution across advertising platforms, from brief to live campaign",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/concord.ad"
  },
  {
   "slug": "concourse.ai",
@@ -16599,17 +16599,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/coris.ai"
  },
  {
-  "slug": "corma.ai",
-  "name": "Corma",
-  "website": "https://corma.ai",
-  "sector": "Security",
-  "country": "United States",
-  "founded": "2025",
-  "one_liner": "Corma builds foundation models for defensive cybersecurity, deployed as an AI workforce that works alongside human security teams (per the company).",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/corma.ai"
- },
- {
   "slug": "corma.io",
   "name": "Corma",
   "website": "https://www.corma.io/",
@@ -16619,6 +16608,17 @@
   "one_liner": "Corma provides software license management and identity access governance for enterprise information technology teams, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/corma.io"
+ },
+ {
+  "slug": "corma.ai",
+  "name": "Corma",
+  "website": "https://corma.ai",
+  "sector": "Security",
+  "country": "United States",
+  "founded": "2025",
+  "one_liner": "Corma builds foundation models for defensive cybersecurity, deployed as an AI workforce that works alongside human security teams (per the company).",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/corma.ai"
  },
  {
   "slug": "corologic.io",
@@ -17545,17 +17545,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/customgpt.ai"
  },
  {
-  "slug": "cuttable.com",
-  "name": "Cuttable",
-  "website": "https://www.cuttable.com/",
-  "sector": "Consumer and media",
-  "country": "Australia",
-  "founded": null,
-  "one_liner": "Cuttable is an AI creative performance system that creates on-brand ads for ecommerce brands advertising on Meta and TikTok.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/cuttable.com"
- },
- {
   "slug": "cuttable.ai",
   "name": "Cuttable",
   "website": "https://cuttable.ai",
@@ -17565,6 +17554,17 @@
   "one_liner": "Per the company, Cuttable turns a brand's existing assets into on-brand ad variations and publishes them to Meta and TikTok.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/cuttable.ai"
+ },
+ {
+  "slug": "cuttable.com",
+  "name": "Cuttable",
+  "website": "https://www.cuttable.com/",
+  "sector": "Consumer and media",
+  "country": "Australia",
+  "founded": null,
+  "one_liner": "Cuttable is an AI creative performance system that creates on-brand ads for ecommerce brands advertising on Meta and TikTok.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/cuttable.com"
  },
  {
   "slug": "cycognito.com",
@@ -20350,17 +20350,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/trydock.ai"
  },
  {
-  "slug": "docketqa.com",
-  "name": "Docket",
-  "website": "https://docketqa.com",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2025",
-  "one_liner": "Docket is an AI-driven QA (quality assurance) testing platform that tests apps the way a person would, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/docketqa.com"
- },
- {
   "slug": "docket.com.br",
   "name": "Docket",
   "website": "https://docket.com.br/",
@@ -20370,6 +20359,17 @@
   "one_liner": "Docket provides document management and AI-powered analysis for credit businesses in Brazil's real estate, banking, and agriculture sectors.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/docket.com.br"
+ },
+ {
+  "slug": "docketqa.com",
+  "name": "Docket",
+  "website": "https://docketqa.com",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2025",
+  "one_liner": "Docket is an AI-driven QA (quality assurance) testing platform that tests apps the way a person would, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/docketqa.com"
  },
  {
   "slug": "docketrun.com",
@@ -22044,17 +22044,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/ellie.ai"
  },
  {
-  "slug": "ellipsishealth.com",
-  "name": "Ellipsis",
-  "website": "https://ellipsishealth.com/",
-  "sector": "Health",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Per the company, Ellipsis Health's Sage is an AI voice agent that conducts automated care management calls for health plans and providers.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/ellipsishealth.com"
- },
- {
   "slug": "ellipsis.dev",
   "name": "Ellipsis",
   "website": "https://ellipsis.dev",
@@ -22064,6 +22053,17 @@
   "one_liner": "Ellipsis provides a cloud infrastructure platform that enables engineering organizations to deploy, isolate, and observe autonomous coding agents with budget controls.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/ellipsis.dev"
+ },
+ {
+  "slug": "ellipsishealth.com",
+  "name": "Ellipsis",
+  "website": "https://ellipsishealth.com/",
+  "sector": "Health",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Per the company, Ellipsis Health's Sage is an AI voice agent that conducts automated care management calls for health plans and providers.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/ellipsishealth.com"
  },
  {
   "slug": "elliptic.co",
@@ -23122,17 +23122,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/eventx.io"
  },
  {
-  "slug": "eventual.ai",
-  "name": "Eventual",
-  "website": "https://www.eventual.ai",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2022",
-  "one_liner": "The company behind Daft, an open-source engine for processing images, video, audio and text, and a cloud service built on it for AI and robotics data.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/eventual.ai"
- },
- {
   "slug": "daft.ai",
   "name": "Eventual",
   "website": "https://www.daft.ai/",
@@ -23142,6 +23131,17 @@
   "one_liner": "Eventual develops Daft, an open-source distributed multimodal dataframe computing engine engineered for artificial intelligence workloads across images, video, and text, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/daft.ai"
+ },
+ {
+  "slug": "eventual.ai",
+  "name": "Eventual",
+  "website": "https://www.eventual.ai",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2022",
+  "one_liner": "The company behind Daft, an open-source engine for processing images, video, audio and text, and a cloud service built on it for AI and robotics data.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/eventual.ai"
  },
  {
   "slug": "everafter.ai",
@@ -24002,17 +24002,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/fastshot.ai"
  },
  {
-  "slug": "fathom.ai",
-  "name": "Fathom",
-  "website": "https://www.fathom.ai",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": "2020",
-  "one_liner": "An AI meeting notetaker that records, transcribes and summarises calls and lets users search across their entire meeting history, now part of Superhuman.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/fathom.ai"
- },
- {
   "slug": "fathom.video",
   "name": "Fathom",
   "website": null,
@@ -24022,6 +24011,17 @@
   "one_liner": "Fathom provides an artificial intelligence meeting recorder that transcribes calls and generates structured summaries, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/fathom.video"
+ },
+ {
+  "slug": "fathom.ai",
+  "name": "Fathom",
+  "website": "https://www.fathom.ai",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": "2020",
+  "one_liner": "An AI meeting notetaker that records, transcribes and summarises calls and lets users search across their entire meeting history, now part of Superhuman.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/fathom.ai"
  },
  {
   "slug": "faunarobotics.com",
@@ -24904,17 +24904,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/fitia.app"
  },
  {
-  "slug": "fivesigmalabs.com",
-  "name": "Five Sigma",
-  "website": "https://fivesigmalabs.com/",
-  "sector": "Finance and insurance",
-  "country": "Israel",
-  "founded": "2017",
-  "one_liner": "Five Sigma provides an AI-native claims management platform for property and casualty insurance carriers, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/fivesigmalabs.com"
- },
- {
   "slug": "fivesigma.ai",
   "name": "Five Sigma",
   "website": "https://fivesigma.ai",
@@ -24924,6 +24913,17 @@
   "one_liner": "Five Sigma provides an AI-native claims management platform with a multi-agent AI claims adjuster, Clive, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/fivesigma.ai"
+ },
+ {
+  "slug": "fivesigmalabs.com",
+  "name": "Five Sigma",
+  "website": "https://fivesigmalabs.com/",
+  "sector": "Finance and insurance",
+  "country": "Israel",
+  "founded": "2017",
+  "one_liner": "Five Sigma provides an AI-native claims management platform for property and casualty insurance carriers, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/fivesigmalabs.com"
  },
  {
   "slug": "fixify.com",
@@ -25509,17 +25509,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/fluence.ai"
  },
  {
-  "slug": "fluency.inc",
-  "name": "Fluency",
-  "website": "https://fluency.inc",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": "2017",
-  "one_liner": "Per the company, Fluency is an agentic advertising operating system that automates multichannel campaign execution, budget pacing, and reporting.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/fluency.inc"
- },
- {
   "slug": "usefluency.com",
   "name": "Fluency",
   "website": "https://usefluency.com",
@@ -25529,6 +25518,17 @@
   "one_liner": "Documents how work actually happens inside a company and uses AI to find what can be automated.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/usefluency.com"
+ },
+ {
+  "slug": "fluency.inc",
+  "name": "Fluency",
+  "website": "https://fluency.inc",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": "2017",
+  "one_liner": "Per the company, Fluency is an agentic advertising operating system that automates multichannel campaign execution, budget pacing, and reporting.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/fluency.inc"
  },
  {
   "slug": "fluent.ai",
@@ -26114,17 +26114,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/freesolo.co"
  },
  {
-  "slug": "freestyle.sh",
-  "name": "Freestyle",
-  "website": "https://www.freestyle.sh",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2024",
-  "one_liner": "Isolated microVM sandbox infrastructure purpose-built for executing agentic code and autonomous developer workflows.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/freestyle.sh"
- },
- {
   "slug": "freestyle.ai",
   "name": "Freestyle",
   "website": "https://www.freestyle.ai",
@@ -26134,6 +26123,17 @@
   "one_liner": "Freestyle creates an intelligent virtual assistant for Gmail that triages email inboxes, drafts replies in the user voice, and automates meeting scheduling, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/freestyle.ai"
+ },
+ {
+  "slug": "freestyle.sh",
+  "name": "Freestyle",
+  "website": "https://www.freestyle.sh",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2024",
+  "one_liner": "Isolated microVM sandbox infrastructure purpose-built for executing agentic code and autonomous developer workflows.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/freestyle.sh"
  },
  {
   "slug": "freightsuite.com",
@@ -27654,17 +27654,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/golf.dev"
  },
  {
-  "slug": "video.golpoai.com",
-  "name": "Golpo",
-  "website": "https://video.golpoai.com/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2025",
-  "one_liner": "Golpo develops an artificial intelligence video creation platform that generates whiteboard explainer and educational animations from prompts and documents.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/video.golpoai.com"
- },
- {
   "slug": "golpoai.com",
   "name": "Golpo",
   "website": "https://video.golpoai.com",
@@ -27674,6 +27663,17 @@
   "one_liner": "Generative AI video platform that converts documents and prompts into animated whiteboard explainer videos, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/golpoai.com"
+ },
+ {
+  "slug": "video.golpoai.com",
+  "name": "Golpo",
+  "website": "https://video.golpoai.com/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2025",
+  "one_liner": "Golpo develops an artificial intelligence video creation platform that generates whiteboard explainer and educational animations from prompts and documents.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/video.golpoai.com"
  },
  {
   "slug": "gong.io",
@@ -28853,17 +28853,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/hadean.com"
  },
  {
-  "slug": "hadrian.io",
-  "name": "Hadrian",
-  "website": "https://hadrian.io",
-  "sector": "Security",
-  "country": "Netherlands",
-  "founded": "2021",
-  "one_liner": "Hadrian runs an agentic AI offensive security platform that continuously maps a company's external attack surface and tests it the way real attackers would, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/hadrian.io"
- },
- {
   "slug": "hadrian.co",
   "name": "Hadrian",
   "website": "https://hadrian.co",
@@ -28873,6 +28862,17 @@
   "one_liner": "Hadrian builds and operates highly automated factories for aerospace and defense customers, running on its Opus AI platform (per the company).",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/hadrian.co"
+ },
+ {
+  "slug": "hadrian.io",
+  "name": "Hadrian",
+  "website": "https://hadrian.io",
+  "sector": "Security",
+  "country": "Netherlands",
+  "founded": "2021",
+  "one_liner": "Hadrian runs an agentic AI offensive security platform that continuously maps a company's external attack surface and tests it the way real attackers would, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/hadrian.io"
  },
  {
   "slug": "hadrius.com",
@@ -33055,17 +33055,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/jerry.ai"
  },
  {
-  "slug": "jestor.com",
-  "name": "Jestor",
-  "website": "https://jestor.com",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": "2019",
-  "one_liner": "A low-code database and internal application platform that uses AI and MCP to build operational workflows.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/jestor.com"
- },
- {
   "slug": "blog.jestor.com",
   "name": "Jestor",
   "website": "https://blog.jestor.com/",
@@ -33075,6 +33064,17 @@
   "one_liner": "Jestor builds internal business tools and AI-powered automations, so teams can organize operations without writing code, according to its blog and its Y Combinator profile.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/blog.jestor.com"
+ },
+ {
+  "slug": "jestor.com",
+  "name": "Jestor",
+  "website": "https://jestor.com",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": "2019",
+  "one_liner": "A low-code database and internal application platform that uses AI and MCP to build operational workflows.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/jestor.com"
  },
  {
   "slug": "jetty.io",
@@ -33297,17 +33297,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/jungle.ai"
  },
  {
-  "slug": "junocompanion.com",
-  "name": "Juno",
-  "website": "https://junocompanion.com/",
-  "sector": "Health",
-  "country": "United Kingdom",
-  "founded": null,
-  "one_liner": "Juno is an AI personal health assistant for people living with chronic illness, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/junocompanion.com"
- },
- {
   "slug": "juno.tax",
   "name": "Juno",
   "website": "https://juno.tax/",
@@ -33317,6 +33306,17 @@
   "one_liner": "Automated tax preparation and review platform built by CPAs for modern accounting practices",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/juno.tax"
+ },
+ {
+  "slug": "junocompanion.com",
+  "name": "Juno",
+  "website": "https://junocompanion.com/",
+  "sector": "Health",
+  "country": "United Kingdom",
+  "founded": null,
+  "one_liner": "Juno is an AI personal health assistant for people living with chronic illness, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/junocompanion.com"
  },
  {
   "slug": "juro.com",
@@ -33605,17 +33605,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/kailashlabs.com"
  },
  {
-  "slug": "withkairos.co",
-  "name": "Kairos",
-  "website": "https://www.withkairos.co/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Kairos develops specialized autonomous artificial intelligence agents designed to encode domain operator expertise and automate mission-critical enterprise workflows, according to the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/withkairos.co"
- },
- {
   "slug": "kairoshealthai.com",
   "name": "Kairos",
   "website": "https://kairoshealthai.com/",
@@ -33625,6 +33614,17 @@
   "one_liner": "Kairos Health automates patient engagement for dental practices, handling phone calls, scheduling, insurance verification, and outbound recalls.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/kairoshealthai.com"
+ },
+ {
+  "slug": "withkairos.co",
+  "name": "Kairos",
+  "website": "https://www.withkairos.co/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Kairos develops specialized autonomous artificial intelligence agents designed to encode domain operator expertise and automate mission-critical enterprise workflows, according to the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/withkairos.co"
  },
  {
   "slug": "kaizenautomation.com",
@@ -35508,15 +35508,15 @@
   "presentofai_url": "https://presentofai.com/spotlight/laminalabs.ai"
  },
  {
-  "slug": "laminar.com",
+  "slug": "laminar.sh",
   "name": "Laminar",
-  "website": "https://laminar.com",
+  "website": "https://laminar.sh",
   "sector": "AI and developer tools",
-  "country": "United States",
+  "country": "United Kingdom",
   "founded": null,
-  "one_liner": "Laminar builds an intelligent automation platform that models enterprise application architecture and executes low-code software releases with automated verification and testing.",
+  "one_liner": "Laminar is an open-source observability platform for artificial intelligence agents that traces multi-step execution flows, tool calls, and runtime anomalies, per company materials.",
   "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/laminar.com"
+  "presentofai_url": "https://presentofai.com/spotlight/laminar.sh"
  },
  {
   "slug": "laminarrun.com",
@@ -35530,15 +35530,15 @@
   "presentofai_url": "https://presentofai.com/spotlight/laminarrun.com"
  },
  {
-  "slug": "laminar.sh",
+  "slug": "laminar.com",
   "name": "Laminar",
-  "website": "https://laminar.sh",
+  "website": "https://laminar.com",
   "sector": "AI and developer tools",
-  "country": "United Kingdom",
+  "country": "United States",
   "founded": null,
-  "one_liner": "Laminar is an open-source observability platform for artificial intelligence agents that traces multi-step execution flows, tool calls, and runtime anomalies, per company materials.",
+  "one_liner": "Laminar builds an intelligent automation platform that models enterprise application architecture and executes low-code software releases with automated verification and testing.",
   "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/laminar.sh"
+  "presentofai_url": "https://presentofai.com/spotlight/laminar.com"
  },
  {
   "slug": "lance.live",
@@ -37477,17 +37477,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/loctax.com"
  },
  {
-  "slug": "paywithlocus.com",
-  "name": "Locus",
-  "website": "https://paywithlocus.com",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Per the company, Locus Pro gives AI agents access to thousands of paid tools through one account and one balance.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/paywithlocus.com"
- },
- {
   "slug": "locus.sh",
   "name": "Locus",
   "website": "https://locus.sh/",
@@ -37497,6 +37486,17 @@
   "one_liner": "An AI-powered transportation management system that automates logistics decisions across first, middle, and last mile delivery (per the company, the world's first agentic TMS).",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/locus.sh"
+ },
+ {
+  "slug": "paywithlocus.com",
+  "name": "Locus",
+  "website": "https://paywithlocus.com",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Per the company, Locus Pro gives AI agents access to thousands of paid tools through one account and one balance.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/paywithlocus.com"
  },
  {
   "slug": "locusrobotics.com",
@@ -41195,17 +41195,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/mirror-ai.com"
  },
  {
-  "slug": "mirrors.dev",
-  "name": "Mirrors",
-  "website": "https://mirrors.dev/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2026",
-  "one_liner": "Real-time steering for production AI agents: write a rule once and it is delivered at the exact step of an agent run where it applies.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/mirrors.dev"
- },
- {
   "slug": "runmirrors.com",
   "name": "Mirrors",
   "website": "https://www.runmirrors.com",
@@ -41215,6 +41204,17 @@
   "one_liner": "Per the company, Mirrors helps teams running AI agents in production identify repeated mistakes and turn each fix into a scoped rule",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/runmirrors.com"
+ },
+ {
+  "slug": "mirrors.dev",
+  "name": "Mirrors",
+  "website": "https://mirrors.dev/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2026",
+  "one_liner": "Real-time steering for production AI agents: write a rule once and it is delivered at the exact step of an agent run where it applies.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/mirrors.dev"
  },
  {
   "slug": "mirvie.com",
@@ -41679,17 +41679,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/moltencloud.com"
  },
  {
-  "slug": "moment.com",
-  "name": "Moment",
-  "website": "https://moment.com/",
-  "sector": "Finance and insurance",
-  "country": "USA",
-  "founded": "2022",
-  "one_liner": "Per the company, Moment is an AI operating system for investment management that unifies trading, portfolio management, and compliance across asset classes.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/moment.com"
- },
- {
   "slug": "moment.ai",
   "name": "Moment",
   "website": "https://moment.com/",
@@ -41699,6 +41688,17 @@
   "one_liner": "According to the company, Moment is an AI operating system for investment management that unifies trading, portfolio management, and compliance across asset classes and currencies.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/moment.ai"
+ },
+ {
+  "slug": "moment.com",
+  "name": "Moment",
+  "website": "https://moment.com/",
+  "sector": "Finance and insurance",
+  "country": "USA",
+  "founded": "2022",
+  "one_liner": "Per the company, Moment is an AI operating system for investment management that unifies trading, portfolio management, and compliance across asset classes.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/moment.com"
  },
  {
   "slug": "momenttext.com",
@@ -43725,17 +43725,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/nimbic-ai.com"
  },
  {
-  "slug": "hirenimble.com",
-  "name": "Nimble",
-  "website": "https://www.hirenimble.com",
-  "sector": "Education",
-  "country": "United States",
-  "founded": "2016",
-  "one_liner": "A teacher hiring platform for K-12 school districts that, the company says, uses predictive analytics on applicant data to help principals find and hire strong teachers.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/hirenimble.com"
- },
- {
   "slug": "nimble.ai",
   "name": "Nimble",
   "website": "https://nimble.ai",
@@ -43745,6 +43734,17 @@
   "one_liner": "Nimble provides fully autonomous fulfillment centers powered by AI robotics, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/nimble.ai"
+ },
+ {
+  "slug": "hirenimble.com",
+  "name": "Nimble",
+  "website": "https://www.hirenimble.com",
+  "sector": "Education",
+  "country": "United States",
+  "founded": "2016",
+  "one_liner": "A teacher hiring platform for K-12 school districts that, the company says, uses predictive analytics on applicant data to help principals find and hire strong teachers.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/hirenimble.com"
  },
  {
   "slug": "ninefives.com",
@@ -47938,17 +47938,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/paligo.net"
  },
  {
-  "slug": "palisade-ai.com",
-  "name": "Palisade",
-  "website": "https://palisade-ai.com/",
-  "sector": "Security",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Per the company, Palisade is an AI security product that watches operating system activity at the kernel level to detect vulnerabilities and applies vetted fixes as kernel-enforced rules across a flee",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/palisade-ai.com"
- },
- {
   "slug": "palisade.run",
   "name": "Palisade",
   "website": "https://palisade.run",
@@ -47958,6 +47947,17 @@
   "one_liner": "Palisade builds AI sales agents for online marketplaces, giving every visitor their own dedicated agent, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/palisade.run"
+ },
+ {
+  "slug": "palisade-ai.com",
+  "name": "Palisade",
+  "website": "https://palisade-ai.com/",
+  "sector": "Security",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Per the company, Palisade is an AI security product that watches operating system activity at the kernel level to detect vulnerabilities and applies vetted fixes as kernel-enforced rules across a flee",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/palisade-ai.com"
  },
  {
   "slug": "pallet.com",
@@ -49610,17 +49610,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/pharelabs.com"
  },
  {
-  "slug": "pharos.health",
-  "name": "Pharos",
-  "website": "https://pharos.health/",
-  "sector": "Health",
-  "country": "United States",
-  "founded": "2024",
-  "one_liner": "Per the company, Pharos automates hospital quality reporting and extracts clinical facts from unstructured medical records to prevent avoidable patient harm.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/pharos.health"
- },
- {
   "slug": "pharos.xyz",
   "name": "Pharos",
   "website": "https://www.pharos.xyz/",
@@ -49630,6 +49619,17 @@
   "one_liner": "Pharos Network is a blockchain Layer 1 platform (a base blockchain network) for tokenized real-world assets and autonomous AI agents, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/pharos.xyz"
+ },
+ {
+  "slug": "pharos.health",
+  "name": "Pharos",
+  "website": "https://pharos.health/",
+  "sector": "Health",
+  "country": "United States",
+  "founded": "2024",
+  "one_liner": "Per the company, Pharos automates hospital quality reporting and extracts clinical facts from unstructured medical records to prevent avoidable patient harm.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/pharos.health"
  },
  {
   "slug": "phasevtrials.com",
@@ -53471,17 +53471,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/rdc.ai"
  },
  {
-  "slug": "rdash.io",
-  "name": "RDash",
-  "website": "https://www.rdash.io",
-  "sector": "Industry and robotics",
-  "country": "India",
-  "founded": "2021",
-  "one_liner": "RDash provides unified construction management software that connects jobsite field teams, materials procurement, design plans, and project accounting, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/rdash.io"
- },
- {
   "slug": "rdash.ai",
   "name": "RDash",
   "website": "https://rdash.ai",
@@ -53491,6 +53480,17 @@
   "one_liner": "A construction management platform that unifies site teams, procurement, design and finance in one system, with an AI copilot layered across all four.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/rdash.ai"
+ },
+ {
+  "slug": "rdash.io",
+  "name": "RDash",
+  "website": "https://www.rdash.io",
+  "sector": "Industry and robotics",
+  "country": "India",
+  "founded": "2021",
+  "one_liner": "RDash provides unified construction management software that connects jobsite field teams, materials procurement, design plans, and project accounting, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/rdash.io"
  },
  {
   "slug": "relayto.com",
@@ -54714,17 +54714,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/regrow.ag"
  },
  {
-  "slug": "rehearsals.ai",
-  "name": "Rehearsals",
-  "website": "https://rehearsals.ai/",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": "2024",
-  "one_liner": "Rehearsals provides AI-powered interview practice with instant voice feedback and scoring for job candidates.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/rehearsals.ai"
- },
- {
   "slug": "runrehearsals.com",
   "name": "Rehearsals",
   "website": "https://www.runrehearsals.com/",
@@ -54734,6 +54723,17 @@
   "one_liner": "Rehearsals is a prediction platform that uses AI twins modeled from real panel members to help businesses test marketing creative, pricing, and product concepts, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/runrehearsals.com"
+ },
+ {
+  "slug": "rehearsals.ai",
+  "name": "Rehearsals",
+  "website": "https://rehearsals.ai/",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": "2024",
+  "one_liner": "Rehearsals provides AI-powered interview practice with instant voice feedback and scoring for job candidates.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/rehearsals.ai"
  },
  {
   "slug": "rejoyhealth.com",
@@ -56694,17 +56694,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/ruka.ai"
  },
  {
-  "slug": "rulebase.ai",
-  "name": "Rulebase",
-  "website": "https://rulebase.ai",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Rulebase provides AI agents that monitor and improve customer operations for regulated financial services, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/rulebase.ai"
- },
- {
   "slug": "rulebase.co",
   "name": "Rulebase",
   "website": "https://rulebase.co",
@@ -56714,6 +56703,17 @@
   "one_liner": "Rulebase develops an artificial intelligence customer conversation observability platform that identifies interaction breakdowns and suggests workflow fixes to improve issue resolution.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/rulebase.co"
+ },
+ {
+  "slug": "rulebase.ai",
+  "name": "Rulebase",
+  "website": "https://rulebase.ai",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Rulebase provides AI agents that monitor and improve customer operations for regulated financial services, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/rulebase.ai"
  },
  {
   "slug": "rulebricks.com",
@@ -58047,17 +58047,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/scintil-photonics.com"
  },
  {
-  "slug": "scispot.io",
-  "name": "Scispot",
-  "website": "https://scispot.io",
-  "sector": "Health",
-  "country": "Canada",
-  "founded": "2021",
-  "one_liner": "Scispot provides a configurable data infrastructure platform combining electronic lab notebooks, laboratory information management, and automated workflow integrations for life science teams.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/scispot.io"
- },
- {
   "slug": "scispot.com",
   "name": "Scispot",
   "website": "https://www.scispot.com",
@@ -58067,6 +58056,17 @@
   "one_liner": "An AI-native operating layer that connects a life sciences lab's instruments, notebooks and inventory into one system, so scientists spend less time on manual data work.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/scispot.com"
+ },
+ {
+  "slug": "scispot.io",
+  "name": "Scispot",
+  "website": "https://scispot.io",
+  "sector": "Health",
+  "country": "Canada",
+  "founded": "2021",
+  "one_liner": "Scispot provides a configurable data infrastructure platform combining electronic lab notebooks, laboratory information management, and automated workflow integrations for life science teams.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/scispot.io"
  },
  {
   "slug": "scooplabs.ai",
@@ -59290,17 +59290,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/sherloqdata.io"
  },
  {
-  "slug": "sherpa.ai",
-  "name": "Sherpa",
-  "website": "https://sherpa.ai",
-  "sector": "AI and developer tools",
-  "country": "Spain",
-  "founded": "2012",
-  "one_liner": "Sherpa.ai provides a federated learning platform that lets organizations train AI models on distributed data without sharing raw data, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/sherpa.ai"
- },
- {
   "slug": "withsherpa.ai",
   "name": "Sherpa",
   "website": "https://www.withsherpa.ai/",
@@ -59310,6 +59299,17 @@
   "one_liner": "Sherpa is a marketing website platform that lets teams and AI agents build, launch, and change website pages from chat tools like Claude, ChatGPT, or Slack, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/withsherpa.ai"
+ },
+ {
+  "slug": "sherpa.ai",
+  "name": "Sherpa",
+  "website": "https://sherpa.ai",
+  "sector": "AI and developer tools",
+  "country": "Spain",
+  "founded": "2012",
+  "one_liner": "Sherpa.ai provides a federated learning platform that lets organizations train AI models on distributed data without sharing raw data, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/sherpa.ai"
  },
  {
   "slug": "shiboleth.ai",
@@ -60555,17 +60555,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/slidely.ai"
  },
  {
-  "slug": "slingshotai.com",
-  "name": "Slingshot AI",
-  "website": "https://slingshotai.com/",
-  "sector": "Health",
-  "country": "USA",
-  "founded": "2022",
-  "one_liner": "Slingshot AI builds a dedicated foundation model for psychology to deliver personalized and accessible conversational mental health support, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/slingshotai.com"
- },
- {
   "slug": "talktoash.com",
   "name": "Slingshot AI",
   "website": "https://www.talktoash.com/",
@@ -60575,6 +60564,17 @@
   "one_liner": "Ash by Slingshot AI provides 24/7 mental health support via text or voice, with more than half a million users according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/talktoash.com"
+ },
+ {
+  "slug": "slingshotai.com",
+  "name": "Slingshot AI",
+  "website": "https://slingshotai.com/",
+  "sector": "Health",
+  "country": "USA",
+  "founded": "2022",
+  "one_liner": "Slingshot AI builds a dedicated foundation model for psychology to deliver personalized and accessible conversational mental health support, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/slingshotai.com"
  },
  {
   "slug": "slite.com",
@@ -60940,17 +60940,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/soket.ai"
  },
  {
-  "slug": "sola-solutions.com",
-  "name": "Sola",
-  "website": "https://www.sola-solutions.com/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2023",
-  "one_liner": "Sola builds an artificial intelligence copilot for robotic process automation, converting screen recordings of browser and desktop actions into self-healing software bots.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/sola-solutions.com"
- },
- {
   "slug": "sola.ai",
   "name": "Sola",
   "website": "https://www.sola.ai/",
@@ -60960,6 +60949,17 @@
   "one_liner": "Sola provides an AI-powered automation platform that transforms recorded screen actions into automated workflows without coding, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/sola.ai"
+ },
+ {
+  "slug": "sola-solutions.com",
+  "name": "Sola",
+  "website": "https://www.sola-solutions.com/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2023",
+  "one_liner": "Sola builds an artificial intelligence copilot for robotic process automation, converting screen recordings of browser and desktop actions into self-healing software bots.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/sola-solutions.com"
  },
  {
   "slug": "solace.care",
@@ -62854,17 +62854,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/strayos.com"
  },
  {
-  "slug": "stream.claims",
-  "name": "Stream",
-  "website": "http://www.stream.claims",
-  "sector": "Finance and insurance",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Stream develops an artificial intelligence claims workbench that ingests medical records and legal documents to automate insurance claims adjudication, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/stream.claims"
- },
- {
   "slug": "stream.security",
   "name": "Stream",
   "website": "https://www.stream.security/",
@@ -62874,6 +62863,17 @@
   "one_liner": "Stream Security provides an AI-first platform for cloud threat detection and response, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/stream.security"
+ },
+ {
+  "slug": "stream.claims",
+  "name": "Stream",
+  "website": "http://www.stream.claims",
+  "sector": "Finance and insurance",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Stream develops an artificial intelligence claims workbench that ingests medical records and legal documents to automate insurance claims adjudication, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/stream.claims"
  },
  {
   "slug": "streamline.ai",
@@ -65461,17 +65461,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/testsprite.com"
  },
  {
-  "slug": "testerarmy.com",
-  "name": "TesterArmy",
-  "website": "https://testerarmy.com",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Per the company, TesterArmy is an AI agent that tests websites and mobile apps by clicking through them like a real user.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/testerarmy.com"
- },
- {
   "slug": "tester.army",
   "name": "TesterArmy",
   "website": "https://tester.army",
@@ -65481,6 +65470,17 @@
   "one_liner": "TesterArmy is an AI agent that tests websites and mobile apps by clicking, typing, and verifying flows in plain language, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/tester.army"
+ },
+ {
+  "slug": "testerarmy.com",
+  "name": "TesterArmy",
+  "website": "https://testerarmy.com",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Per the company, TesterArmy is an AI agent that tests websites and mobile apps by clicking through them like a real user.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/testerarmy.com"
  },
  {
   "slug": "testlio.com",
@@ -70906,17 +70906,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/volumez.com"
  },
  {
-  "slug": "vooma.ai",
-  "name": "Vooma",
-  "website": "https://www.vooma.ai",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": "2022",
-  "one_liner": "Vooma is an AI agent platform for logistics that automates quoting, load building, scheduling, covering, and tracking for freight brokers and carriers, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/vooma.ai"
- },
- {
   "slug": "vooma.com",
   "name": "Vooma",
   "website": "https://www.vooma.com",
@@ -70926,6 +70915,17 @@
   "one_liner": "AI agents that read freight brokers' emails and calls, quote and build loads, and update transportation systems automatically.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/vooma.com"
+ },
+ {
+  "slug": "vooma.ai",
+  "name": "Vooma",
+  "website": "https://www.vooma.ai",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": "2022",
+  "one_liner": "Vooma is an AI agent platform for logistics that automates quoting, load building, scheduling, covering, and tracking for freight brokers and carriers, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/vooma.ai"
  },
  {
   "slug": "voquill.com",
@@ -71907,17 +71907,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/wiliot.com"
  },
  {
-  "slug": "withwillow.ai",
-  "name": "Willow",
-  "website": "https://withwillow.ai/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Willow provides identity, access control, and governance for AI agents operating in enterprise environments, per the company.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/withwillow.ai"
- },
- {
   "slug": "willowvoice.com",
   "name": "Willow",
   "website": "https://willowvoice.com/",
@@ -71927,6 +71916,17 @@
   "one_liner": "Context-aware AI voice dictation software designed to replace keyboard typing across desktop and mobile applications, per the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/willowvoice.com"
+ },
+ {
+  "slug": "withwillow.ai",
+  "name": "Willow",
+  "website": "https://withwillow.ai/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Willow provides identity, access control, and governance for AI agents operating in enterprise environments, per the company.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/withwillow.ai"
  },
  {
   "slug": "wilmo.ai",
@@ -72675,6 +72675,17 @@
   "one_liner": "YAS turns live machine and driving data into real-time risk scores for insurance pricing and fleet safety, according to the company.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/yas.io"
+ },
+ {
+  "slug": "yaara.ai",
+  "name": "Yaara",
+  "website": "https://yaara.ai",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Per the company, Yaara is an AI writing platform for marketing copy, blog posts, emails and social content.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/yaara.ai"
  },
  {
   "slug": "yabble.com",
@@ -76351,17 +76362,6 @@
   "presentofai_url": "https://presentofai.com/spotlight/vly.ai"
  },
  {
-  "slug": "voize.de",
-  "name": "voize",
-  "website": "https://voize.de/",
-  "sector": "Health",
-  "country": "Germany",
-  "founded": "2020",
-  "one_liner": "voize develops a conversational artificial intelligence digital assistant that converts spoken nursing notes into structured electronic health documentation across eldercare and clinical facilities.",
-  "listing_type": "spotlight",
-  "presentofai_url": "https://presentofai.com/spotlight/voize.de"
- },
- {
   "slug": "voize.ai",
   "name": "voize",
   "website": "https://www.voize.ai",
@@ -76371,6 +76371,17 @@
   "one_liner": "A voice app that turns what a nurse says out loud during care into structured documentation, so less of a shift is spent typing it up afterward.",
   "listing_type": "spotlight",
   "presentofai_url": "https://presentofai.com/spotlight/voize.ai"
+ },
+ {
+  "slug": "voize.de",
+  "name": "voize",
+  "website": "https://voize.de/",
+  "sector": "Health",
+  "country": "Germany",
+  "founded": "2020",
+  "one_liner": "voize develops a conversational artificial intelligence digital assistant that converts spoken nursing notes into structured electronic health documentation across eldercare and clinical facilities.",
+  "listing_type": "spotlight",
+  "presentofai_url": "https://presentofai.com/spotlight/voize.de"
  },
  {
   "slug": "volytica.com",
@@ -77825,17 +77836,6 @@
   "presentofai_url": "https://presentofai.com/companies/aiconverthub.com"
  },
  {
-  "slug": "ai-coverletter-generator.com",
-  "name": "AI Cover Letter Generator",
-  "website": "https://ai-coverletter-generator.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Generate tailored cover letters from resume and job description.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/ai-coverletter-generator.com"
- },
- {
   "slug": "aicoverlettergenerator.me",
   "name": "AI Cover Letter Generator",
   "website": "https://aicoverlettergenerator.me",
@@ -77845,6 +77845,17 @@
   "one_liner": "Experience the future of job application with our AI Cover Letter Generator.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aicoverlettergenerator.me"
+ },
+ {
+  "slug": "ai-coverletter-generator.com",
+  "name": "AI Cover Letter Generator",
+  "website": "https://ai-coverletter-generator.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Generate tailored cover letters from resume and job description.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/ai-coverletter-generator.com"
  },
  {
   "slug": "aicreate.video",
@@ -77913,17 +77924,6 @@
   "presentofai_url": "https://presentofai.com/companies/ai-detector.online"
  },
  {
-  "slug": "aidetectorpro.com",
-  "name": "AI Detector Pro",
-  "website": "https://aidetectorpro.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI Detector Pro: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aidetectorpro.com"
- },
- {
   "slug": "brandwell.ai",
   "name": "AI Detector Pro",
   "website": "https://brandwell.ai",
@@ -77933,6 +77933,17 @@
   "one_liner": "Free AI content detector from Brandwell helps mitigate the risk of being punished by Google for using AI generated content.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/brandwell.ai"
+ },
+ {
+  "slug": "aidetectorpro.com",
+  "name": "AI Detector Pro",
+  "website": "https://aidetectorpro.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI Detector Pro: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aidetectorpro.com"
  },
  {
   "slug": "aidetectorwriter.com",
@@ -78309,17 +78320,6 @@
   "presentofai_url": "https://presentofai.com/companies/aihairchanger.com"
  },
  {
-  "slug": "aihairstyle.net",
-  "name": "AI Hairstyle",
-  "website": "https://aihairstyle.net",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI Hairstyle is an online tool that uses artificial intelligence to let users virtually try on various hairstyles, hair colors, and lengths.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aihairstyle.net"
- },
- {
   "slug": "aihairstyle.design",
   "name": "AI Hairstyle",
   "website": "https://aihairstyle.design",
@@ -78329,6 +78329,17 @@
   "one_liner": "Discover your perfect hairstyle in seconds with AI Hairstyle, a free, AI-powered tool that lets you try on dozens of haircuts and colors instantly.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aihairstyle.design"
+ },
+ {
+  "slug": "aihairstyle.net",
+  "name": "AI Hairstyle",
+  "website": "https://aihairstyle.net",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI Hairstyle is an online tool that uses artificial intelligence to let users virtually try on various hairstyles, hair colors, and lengths.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aihairstyle.net"
  },
  {
   "slug": "aihairstylestudio.com",
@@ -78529,17 +78540,6 @@
   "presentofai_url": "https://presentofai.com/companies/mobileaction.co"
  },
  {
-  "slug": "aikissingvideogenerator.online",
-  "name": "AI Kissing Video Generator",
-  "website": "https://aikissingvideogenerator.online",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "A web-based AI tool that generates personalized kissing videos by combining two user-uploaded photos into a realistic romantic scene.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aikissingvideogenerator.online"
- },
- {
   "slug": "aikissinggenerator.com",
   "name": "AI Kissing Video Generator",
   "website": "https://aikissinggenerator.com",
@@ -78549,6 +78549,17 @@
   "one_liner": "Transform your photos into kissing videos in minutes | Romantic & Private & Anonymous",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aikissinggenerator.com"
+ },
+ {
+  "slug": "aikissingvideogenerator.online",
+  "name": "AI Kissing Video Generator",
+  "website": "https://aikissingvideogenerator.online",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "A web-based AI tool that generates personalized kissing videos by combining two user-uploaded photos into a realistic romantic scene.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aikissingvideogenerator.online"
  },
  {
   "slug": "aikungfu.net",
@@ -83380,17 +83391,6 @@
   "presentofai_url": "https://presentofai.com/companies/aidbase.ai"
  },
  {
-  "slug": "aide.dev",
-  "name": "Aide",
-  "website": "https://aide.dev/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "AI agents for software engineering, scaled at inference time",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aide.dev"
- },
- {
   "slug": "aide.app",
   "name": "Aide",
   "website": "https://aide.app",
@@ -83400,6 +83400,17 @@
   "one_liner": "Aide is an AI platform developed to optimize customer experience (CX) operations.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aide.app"
+ },
+ {
+  "slug": "aide.dev",
+  "name": "Aide",
+  "website": "https://aide.dev/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "AI agents for software engineering, scaled at inference time",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aide.dev"
  },
  {
   "slug": "codestory.ai",
@@ -83611,17 +83622,6 @@
   "presentofai_url": "https://presentofai.com/companies/aimi.fm"
  },
  {
-  "slug": "aimirim.com.br",
-  "name": "Aimirim",
-  "website": "https://aimirimsti.com.br/",
-  "sector": "Industry and robotics",
-  "country": "Brazil",
-  "founded": null,
-  "one_liner": "Plataforma de automação industrial com IA: Tupana integra PIMS, MES e controle autonomo sem trocar infraestrutura",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aimirim.com.br"
- },
- {
   "slug": "aimirimsti.com.br",
   "name": "Aimirim",
   "website": "https://aimirimsti.com.br/",
@@ -83631,6 +83631,17 @@
   "one_liner": "Plataforma de automação industrial com IA: Tupana integra PIMS, MES e controle autonomo sem trocar infraestrutura",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aimirimsti.com.br"
+ },
+ {
+  "slug": "aimirim.com.br",
+  "name": "Aimirim",
+  "website": "https://aimirimsti.com.br/",
+  "sector": "Industry and robotics",
+  "country": "Brazil",
+  "founded": null,
+  "one_liner": "Plataforma de automação industrial com IA: Tupana integra PIMS, MES e controle autonomo sem trocar infraestrutura",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aimirim.com.br"
  },
  {
   "slug": "ain.finance",
@@ -84975,17 +84986,6 @@
   "presentofai_url": "https://presentofai.com/companies/alvaria.com"
  },
  {
-  "slug": "alya.ai",
-  "name": "Alya",
-  "website": "https://alya.ai",
-  "sector": "Business software",
-  "country": null,
-  "founded": null,
-  "one_liner": "The #1 solution for digital marketers to grow their online revenues.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/alya.ai"
- },
- {
   "slug": "alyatherapist.xyz",
   "name": "Alya",
   "website": "https://alyatherapist.xyz",
@@ -84995,6 +84995,17 @@
   "one_liner": "AI-driven therapy app for mental health support and personal growth.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/alyatherapist.xyz"
+ },
+ {
+  "slug": "alya.ai",
+  "name": "Alya",
+  "website": "https://alya.ai",
+  "sector": "Business software",
+  "country": null,
+  "founded": null,
+  "one_liner": "The #1 solution for digital marketers to grow their online revenues.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/alya.ai"
  },
  {
   "slug": "alysiscode.com",
@@ -87967,17 +87978,6 @@
   "presentofai_url": "https://presentofai.com/companies/atlasnavi.com"
  },
  {
-  "slug": "atomicvest.com",
-  "name": "Atomic",
-  "website": "https://www.atomicvest.com/",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "API that lets companies embed investment accounts into their services",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/atomicvest.com"
- },
- {
   "slug": "atomic.supply",
   "name": "Atomic",
   "website": "https://www.atomic.supply/",
@@ -87987,6 +87987,17 @@
   "one_liner": "Planning built for your business",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/atomic.supply"
+ },
+ {
+  "slug": "atomicvest.com",
+  "name": "Atomic",
+  "website": "https://www.atomicvest.com/",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "API that lets companies embed investment accounts into their services",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/atomicvest.com"
  },
  {
   "slug": "atomicagent.io",
@@ -91916,17 +91927,6 @@
   "presentofai_url": "https://presentofai.com/companies/blaxel.ai"
  },
  {
-  "slug": "blaze.money",
-  "name": "Blaze",
-  "website": "https://blaze.money",
-  "sector": "Finance and insurance",
-  "country": null,
-  "founded": null,
-  "one_liner": "Agentic Finance for your Life and Business",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/blaze.money"
- },
- {
   "slug": "withblaze.app",
   "name": "Blaze",
   "website": "https://withblaze.app/",
@@ -91936,6 +91936,17 @@
   "one_liner": "Marketing automation for the modern world",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/withblaze.app"
+ },
+ {
+  "slug": "blaze.money",
+  "name": "Blaze",
+  "website": "https://blaze.money",
+  "sector": "Finance and insurance",
+  "country": null,
+  "founded": null,
+  "one_liner": "Agentic Finance for your Life and Business",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/blaze.money"
  },
  {
   "slug": "blazesql.com",
@@ -94875,17 +94886,6 @@
   "presentofai_url": "https://presentofai.com/companies/cairns.ai"
  },
  {
-  "slug": "cake.me",
-  "name": "Cake AI",
-  "website": "https://cake.me",
-  "sector": "Business software",
-  "country": null,
-  "founded": null,
-  "one_liner": "Tailor your resume to match job descriptions with Cake AI's ATS Resume Checker, ensuring your resume meets ATS criteria and reaches hiring managers.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/cake.me"
- },
- {
   "slug": "cake.ai",
   "name": "Cake AI",
   "website": "https://cake.ai",
@@ -94895,6 +94895,17 @@
   "one_liner": "Unlock the power of open-source AI - Accelerate your AI projects with Cake's comprehensive open-source platform, offering seamless integrations and control over advanced AI components without the trad",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/cake.ai"
+ },
+ {
+  "slug": "cake.me",
+  "name": "Cake AI",
+  "website": "https://cake.me",
+  "sector": "Business software",
+  "country": null,
+  "founded": null,
+  "one_liner": "Tailor your resume to match job descriptions with Cake AI's ATS Resume Checker, ensuring your resume meets ATS criteria and reaches hiring managers.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/cake.me"
  },
  {
   "slug": "cakewalk.io",
@@ -95810,17 +95821,6 @@
   "presentofai_url": "https://presentofai.com/companies/getcartwheel.com"
  },
  {
-  "slug": "getcarv.com",
-  "name": "Carv",
-  "website": "https://getcarv.com/",
-  "sector": "Consumer and media",
-  "country": "United Kingdom",
-  "founded": null,
-  "one_liner": "Wearable ski coach. Ski better and have more fun.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/getcarv.com"
- },
- {
   "slug": "carv.com",
   "name": "Carv",
   "website": "https://carv.com",
@@ -95830,6 +95830,17 @@
   "one_liner": "Carv is AI purpose-built to take over admin tasks related to intake calls & interviews.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/carv.com"
+ },
+ {
+  "slug": "getcarv.com",
+  "name": "Carv",
+  "website": "https://getcarv.com/",
+  "sector": "Consumer and media",
+  "country": "United Kingdom",
+  "founded": null,
+  "one_liner": "Wearable ski coach. Ski better and have more fun.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/getcarv.com"
  },
  {
   "slug": "casablanca.ai",
@@ -95854,17 +95865,6 @@
   "presentofai_url": "https://presentofai.com/companies/casama.ai"
  },
  {
-  "slug": "appbuilder.sh",
-  "name": "Cascade",
-  "website": "https://appbuilder.sh",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": ", Open-source, local-first AI app builder: describe an app and an agent plans it, writes the code, builds it in a sandbox and checks it in a browser.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/appbuilder.sh"
- },
- {
   "slug": "cascade.ai",
   "name": "Cascade",
   "website": "https://cascade.ai/",
@@ -95874,6 +95874,17 @@
   "one_liner": "cascade.ai is for sale on Spaceship",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/cascade.ai"
+ },
+ {
+  "slug": "appbuilder.sh",
+  "name": "Cascade",
+  "website": "https://appbuilder.sh",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": ", Open-source, local-first AI app builder: describe an app and an agent plans it, writes the code, builds it in a sandbox and checks it in a browser.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/appbuilder.sh"
  },
  {
   "slug": "cascade.app",
@@ -100914,17 +100925,6 @@
   "presentofai_url": "https://presentofai.com/companies/conquiro.ai"
  },
  {
-  "slug": "consensus.ai",
-  "name": "Consensus",
-  "website": "https://consensus.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI-driven search engine for finding friends and like-minded individuals",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/consensus.ai"
- },
- {
   "slug": "consensus.app",
   "name": "Consensus",
   "website": "https://consensus.app",
@@ -100934,6 +100934,17 @@
   "one_liner": "Consensus is a powerful search engine that revolutionizes the way we find evidence-based answers from research papers.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/consensus.app"
+ },
+ {
+  "slug": "consensus.ai",
+  "name": "Consensus",
+  "website": "https://consensus.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI-driven search engine for finding friends and like-minded individuals",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/consensus.ai"
  },
  {
   "slug": "constella.app",
@@ -102047,17 +102058,6 @@
   "presentofai_url": "https://presentofai.com/companies/covric.com"
  },
  {
-  "slug": "cracked.so",
-  "name": "Cracked",
-  "website": "https://cracked.so",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": "2024",
-  "one_liner": "Cracked - Your AI Motion Graphics Copilot for Instant Animation",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/cracked.so"
- },
- {
   "slug": "cracked.ai",
   "name": "Cracked",
   "website": "https://cracked.ai",
@@ -102067,6 +102067,17 @@
   "one_liner": "Cracked: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/cracked.ai"
+ },
+ {
+  "slug": "cracked.so",
+  "name": "Cracked",
+  "website": "https://cracked.so",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": "2024",
+  "one_liner": "Cracked - Your AI Motion Graphics Copilot for Instant Animation",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/cracked.so"
  },
  {
   "slug": "crackerjackresume.com",
@@ -102905,17 +102916,6 @@
   "presentofai_url": "https://presentofai.com/companies/curacel.ai"
  },
  {
-  "slug": "curieai.tech",
-  "name": "Curie",
-  "website": "https://curieai.tech",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Curie is an AI research assistant built for real scientific work, not a generalist chatbot.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/curieai.tech"
- },
- {
   "slug": "curietech.ai",
   "name": "Curie",
   "website": "https://curietech.ai",
@@ -102936,6 +102936,17 @@
   "one_liner": "Millions of people ask ChatGPT what to buy",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/curie.co"
+ },
+ {
+  "slug": "curieai.tech",
+  "name": "Curie",
+  "website": "https://curieai.tech",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Curie is an AI research assistant built for real scientific work, not a generalist chatbot.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/curieai.tech"
  },
  {
   "slug": "heycurio.com",
@@ -103114,17 +103125,6 @@
   "presentofai_url": "https://presentofai.com/companies/cybertiks.com"
  },
  {
-  "slug": "otterize.com",
-  "name": "Cyera",
-  "website": "https://www.cyera.com/",
-  "sector": "Security",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "The Data, Identity & AI Security Platform - protect and control your data and AI",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/otterize.com"
- },
- {
   "slug": "cyera.io",
   "name": "Cyera",
   "website": "https://www.cyera.com/",
@@ -103134,6 +103134,17 @@
   "one_liner": "AI and data security platform for DSPM and DLP",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/cyera.io"
+ },
+ {
+  "slug": "otterize.com",
+  "name": "Cyera",
+  "website": "https://www.cyera.com/",
+  "sector": "Security",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "The Data, Identity & AI Security Platform - protect and control your data and AI",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/otterize.com"
  },
  {
   "slug": "trail.security",
@@ -111826,17 +111837,6 @@
   "presentofai_url": "https://presentofai.com/companies/fablesimulation.com"
  },
  {
-  "slug": "fabric.so",
-  "name": "Fabric",
-  "website": "https://fabric.so/",
-  "sector": "AI and developer tools",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "The AI workspace that thinks with you",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/fabric.so"
- },
- {
   "slug": "fabric.inc",
   "name": "Fabric",
   "website": "https://fabric.inc",
@@ -111846,6 +111846,17 @@
   "one_liner": "Merchandising layer for AI shopping",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/fabric.inc"
+ },
+ {
+  "slug": "fabric.so",
+  "name": "Fabric",
+  "website": "https://fabric.so/",
+  "sector": "AI and developer tools",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "The AI workspace that thinks with you",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/fabric.so"
  },
  {
   "slug": "the-millshop-online.co.uk",
@@ -120857,17 +120868,6 @@
   "presentofai_url": "https://presentofai.com/companies/harmonai.org"
  },
  {
-  "slug": "harmonic.fun",
-  "name": "Harmonic",
-  "website": "https://harmonic.fun",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Harmonic builds Aristotle, an AI that formally verifies software, hardware and math with machine-checked Lean 4 proofs.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/harmonic.fun"
- },
- {
   "slug": "harmonic.ai",
   "name": "Harmonic",
   "website": "https://harmonic.ai",
@@ -120877,6 +120877,17 @@
   "one_liner": "196 | | AI company & startup discovery data (VC/GTM) | Venture-backed (funding details N/A)",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/harmonic.ai"
+ },
+ {
+  "slug": "harmonic.fun",
+  "name": "Harmonic",
+  "website": "https://harmonic.fun",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Harmonic builds Aristotle, an AI that formally verifies software, hardware and math with machine-checked Lean 4 proofs.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/harmonic.fun"
  },
  {
   "slug": "harmonize.ai",
@@ -122980,17 +122991,6 @@
   "presentofai_url": "https://presentofai.com/companies/howolddoilook.io"
  },
  {
-  "slug": "howolddoilook.me",
-  "name": "How Old Do I Look",
-  "website": "https://howolddoilook.me",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "How Old Do I Look? Free AI Face Age Detector | How Old Do I Look",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/howolddoilook.me"
- },
- {
   "slug": "how-old-do-i-look.org",
   "name": "How Old Do I Look",
   "website": "https://how-old-do-i-look.org",
@@ -123000,6 +123000,17 @@
   "one_liner": "How Old Do I Look is a website that uses AI to estimate a person's age from an uploaded image.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/how-old-do-i-look.org"
+ },
+ {
+  "slug": "howolddoilook.me",
+  "name": "How Old Do I Look",
+  "website": "https://howolddoilook.me",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "How Old Do I Look? Free AI Face Age Detector | How Old Do I Look",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/howolddoilook.me"
  },
  {
   "slug": "howolddoyoulook.com",
@@ -123189,17 +123200,6 @@
   "presentofai_url": "https://presentofai.com/companies/aihumanize.io"
  },
  {
-  "slug": "humanizeai.com",
-  "name": "Humanize AI",
-  "website": "https://humanizeai.com",
-  "sector": "Industry and robotics",
-  "country": null,
-  "founded": null,
-  "one_liner": "Humanize AI refines AI-generated text, making it sound more natural and human-like.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/humanizeai.com"
- },
- {
   "slug": "humanize.com",
   "name": "Humanize AI",
   "website": "https://humanize.com",
@@ -123209,6 +123209,17 @@
   "one_liner": "Humanize AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/humanize.com"
+ },
+ {
+  "slug": "humanizeai.com",
+  "name": "Humanize AI",
+  "website": "https://humanizeai.com",
+  "sector": "Industry and robotics",
+  "country": null,
+  "founded": null,
+  "one_liner": "Humanize AI refines AI-generated text, making it sound more natural and human-like.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/humanizeai.com"
  },
  {
   "slug": "thehumanizeai.pro",
@@ -127424,17 +127435,6 @@
   "presentofai_url": "https://presentofai.com/companies/juniper.net"
  },
  {
-  "slug": "getjuno.ai",
-  "name": "Juno",
-  "website": "https://getjuno.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Juno makes data science 10x better by debugging your code automatically.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/getjuno.ai"
- },
- {
   "slug": "withjuno.com",
   "name": "Juno",
   "website": "https://withjuno.com",
@@ -127444,6 +127444,17 @@
   "one_liner": "Revolutionize workplace cultures with Juno, the AI Employee Benefits Platform",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/withjuno.com"
+ },
+ {
+  "slug": "getjuno.ai",
+  "name": "Juno",
+  "website": "https://getjuno.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Juno makes data science 10x better by debugging your code automatically.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/getjuno.ai"
  },
  {
   "slug": "juo.io",
@@ -130746,17 +130757,6 @@
   "presentofai_url": "https://presentofai.com/companies/landing.so"
  },
  {
-  "slug": "landinghero.ai",
-  "name": "LandingHero AI",
-  "website": "https://landinghero.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Most visitors land on your website, have questions, and leave without answers.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/landinghero.ai"
- },
- {
   "slug": "landinghero.com",
   "name": "LandingHero AI",
   "website": "https://landinghero.com",
@@ -130766,6 +130766,17 @@
   "one_liner": "LandingHero AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/landinghero.com"
+ },
+ {
+  "slug": "landinghero.ai",
+  "name": "LandingHero AI",
+  "website": "https://landinghero.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Most visitors land on your website, have questions, and leave without answers.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/landinghero.ai"
  },
  {
   "slug": "landing-page.io",
@@ -130944,17 +130955,6 @@
   "presentofai_url": "https://presentofai.com/companies/lantaai.com"
  },
  {
-  "slug": "lantern.ai",
-  "name": "Lantern",
-  "website": "https://lantern.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI-powered platform for fund and portfolio analytics and insights.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/lantern.ai"
- },
- {
   "slug": "withlantern.com",
   "name": "Lantern",
   "website": "https://withlantern.com",
@@ -130964,6 +130964,17 @@
   "one_liner": "Lantern is an AI-powered sales engagement platform that helps sales teams personalize outreach, improve response rates, and close more deals.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/withlantern.com"
+ },
+ {
+  "slug": "lantern.ai",
+  "name": "Lantern",
+  "website": "https://lantern.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI-powered platform for fund and portfolio analytics and insights.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/lantern.ai"
  },
  {
   "slug": "lantern.dev",
@@ -133507,17 +133518,6 @@
   "presentofai_url": "https://presentofai.com/companies/locusextension.com"
  },
  {
-  "slug": "lodestarspace.com",
-  "name": "Lodestar Space",
-  "website": "https://www.lodestar.space/",
-  "sector": "Consumer and media",
-  "country": "Canada",
-  "founded": null,
-  "one_liner": "Lodestar is building the first autonomous AI fighter-pilot for space, to power in-orbit bodyguard satellites and deliver orbital defence as a service to high-va",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/lodestarspace.com"
- },
- {
   "slug": "lodestar.space",
   "name": "Lodestar Space",
   "website": "https://www.lodestar.space/",
@@ -133527,6 +133527,17 @@
   "one_liner": "Lodestar is building the first autonomous AI fighter-pilot for space, to power in-orbit bodyguard satellites and deliver orbital defence as a service to high-va",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/lodestar.space"
+ },
+ {
+  "slug": "lodestarspace.com",
+  "name": "Lodestar Space",
+  "website": "https://www.lodestar.space/",
+  "sector": "Consumer and media",
+  "country": "Canada",
+  "founded": null,
+  "one_liner": "Lodestar is building the first autonomous AI fighter-pilot for space, to power in-orbit bodyguard satellites and deliver orbital defence as a service to high-va",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/lodestarspace.com"
  },
  {
   "slug": "lodgify.com",
@@ -141735,17 +141746,6 @@
   "presentofai_url": "https://presentofai.com/companies/imgeditor.co"
  },
  {
-  "slug": "nanobananaai.org",
-  "name": "Nano Banana AI",
-  "website": "https://nanobananaai.org",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "Free AI tool for image creation and editing with natural language prompts.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/nanobananaai.org"
- },
- {
   "slug": "nano-banana-ai.net",
   "name": "Nano Banana AI",
   "website": "https://nano-banana-ai.net",
@@ -141755,6 +141755,17 @@
   "one_liner": "Nano Banana AI Image Generator: Edit & Create with Gemini 2.5",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/nano-banana-ai.net"
+ },
+ {
+  "slug": "nanobananaai.org",
+  "name": "Nano Banana AI",
+  "website": "https://nanobananaai.org",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "Free AI tool for image creation and editing with natural language prompts.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/nanobananaai.org"
  },
  {
   "slug": "nanobnana.com",
@@ -142384,17 +142395,6 @@
   "presentofai_url": "https://presentofai.com/companies/neighborbrite.com"
  },
  {
-  "slug": "nekt.com.br",
-  "name": "Nekt",
-  "website": "https://www.nekt.com/",
-  "sector": "AI and developer tools",
-  "country": "Brazil",
-  "founded": null,
-  "one_liner": "Data platform for AI agents. Connect, govern, and serve trusted data via SQL and MCP.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/nekt.com.br"
- },
- {
   "slug": "nekt.ai",
   "name": "Nekt",
   "website": "https://www.nekt.com/",
@@ -142404,6 +142404,17 @@
   "one_liner": "Nekt is the data platform for AI agents",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/nekt.ai"
+ },
+ {
+  "slug": "nekt.com.br",
+  "name": "Nekt",
+  "website": "https://www.nekt.com/",
+  "sector": "AI and developer tools",
+  "country": "Brazil",
+  "founded": null,
+  "one_liner": "Data platform for AI agents. Connect, govern, and serve trusted data via SQL and MCP.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/nekt.com.br"
  },
  {
   "slug": "nekton.ai",
@@ -144485,17 +144496,6 @@
   "presentofai_url": "https://presentofai.com/companies/numerous.ai"
  },
  {
-  "slug": "numia.ai",
-  "name": "Numia",
-  "website": "https://numia.co",
-  "sector": "Business software",
-  "country": "Brazil",
-  "founded": null,
-  "one_liner": "Real-time orchestration platform for physical locations with AI",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/numia.ai"
- },
- {
   "slug": "numia.co",
   "name": "Numia",
   "website": "https://numia.co/",
@@ -144505,6 +144505,17 @@
   "one_liner": "Real-time AI orchestration platform for physical branch operations",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/numia.co"
+ },
+ {
+  "slug": "numia.ai",
+  "name": "Numia",
+  "website": "https://numia.co",
+  "sector": "Business software",
+  "country": "Brazil",
+  "founded": null,
+  "one_liner": "Real-time orchestration platform for physical locations with AI",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/numia.ai"
  },
  {
   "slug": "nuon.ai",
@@ -145321,17 +145332,6 @@
   "presentofai_url": "https://presentofai.com/companies/worldmonitor.app"
  },
  {
-  "slug": "artificialwatch.com",
-  "name": "Official Site",
-  "website": "https://artificialwatch.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "ArtificialWatch | Alerts the minute a new AI model is released, across labs.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/artificialwatch.com"
- },
- {
   "slug": "aiweekly.co",
   "name": "Official Site",
   "website": "https://aiweekly.co",
@@ -145341,6 +145341,17 @@
   "one_liner": "AI Weekly | Independent AI news newsletter, 3x/week since 2015, read by 44,000+ professionals.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/aiweekly.co"
+ },
+ {
+  "slug": "artificialwatch.com",
+  "name": "Official Site",
+  "website": "https://artificialwatch.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "ArtificialWatch | Alerts the minute a new AI model is released, across labs.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/artificialwatch.com"
  },
  {
   "slug": "debarghyadas.com",
@@ -147862,17 +147873,6 @@
   "presentofai_url": "https://presentofai.com/companies/ozbrain.com"
  },
  {
-  "slug": "oze.guru",
-  "name": "Oze",
-  "website": "https://getoze.com/",
-  "sector": "Finance and insurance",
-  "country": "Ghana",
-  "founded": null,
-  "one_liner": "Oze helps African SMEs run and grow their business, while Oze Originate gives banks and MFIs AI credit scoring and lending software",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/oze.guru"
- },
- {
   "slug": "getoze.com",
   "name": "Oze",
   "website": "https://getoze.com/",
@@ -147882,6 +147882,17 @@
   "one_liner": "Oze helps African SMEs run and grow their business, while Oze Originate gives banks and MFIs AI credit scoring and lending software",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/getoze.com"
+ },
+ {
+  "slug": "oze.guru",
+  "name": "Oze",
+  "website": "https://getoze.com/",
+  "sector": "Finance and insurance",
+  "country": "Ghana",
+  "founded": null,
+  "one_liner": "Oze helps African SMEs run and grow their business, while Oze Originate gives banks and MFIs AI credit scoring and lending software",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/oze.guru"
  },
  {
   "slug": "p-1.ai",
@@ -149633,17 +149644,6 @@
   "presentofai_url": "https://presentofai.com/companies/perception-point.io"
  },
  {
-  "slug": "perchance-ai.net",
-  "name": "Perchance AI",
-  "website": "https://perchance-ai.net",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Explore Free AI Tools at Perchance AI - Your Ultimate Directory",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/perchance-ai.net"
- },
- {
   "slug": "perchanceai.cc",
   "name": "Perchance AI",
   "website": "https://perchanceai.cc",
@@ -149653,6 +149653,17 @@
   "one_liner": "Perchance AI is a free online platform for creating and sharing custom random text generators.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/perchanceai.cc"
+ },
+ {
+  "slug": "perchance-ai.net",
+  "name": "Perchance AI",
+  "website": "https://perchance-ai.net",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Explore Free AI Tools at Perchance AI - Your Ultimate Directory",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/perchance-ai.net"
  },
  {
   "slug": "perchancestory.com",
@@ -156761,17 +156772,6 @@
   "presentofai_url": "https://presentofai.com/companies/rantir.com"
  },
  {
-  "slug": "raphaelai.org",
-  "name": "Raphael AI",
-  "website": "https://raphaelai.org",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "Unlimited free AI image generator for stunning visuals from text.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/raphaelai.org"
- },
- {
   "slug": "raphael.app",
   "name": "Raphael AI",
   "website": "https://raphael.app",
@@ -156781,6 +156781,17 @@
   "one_liner": "Raphael AI is an AI-powered research assistant that helps users quickly understand and synthesize information from various sources like PDFs, web pages, and YouTube videos.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/raphael.app"
+ },
+ {
+  "slug": "raphaelai.org",
+  "name": "Raphael AI",
+  "website": "https://raphaelai.org",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "Unlimited free AI image generator for stunning visuals from text.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/raphaelai.org"
  },
  {
   "slug": "rapidreply.ai",
@@ -158367,17 +158378,6 @@
   "presentofai_url": "https://presentofai.com/companies/rehearsenow.ai"
  },
  {
-  "slug": "tryreindeer.com",
-  "name": "Reindeer",
-  "website": "https://tryreindeer.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI-powered IDE for databases: generates, autocompletes, and fixes SQL.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/tryreindeer.com"
- },
- {
   "slug": "reindeer.ai",
   "name": "Reindeer",
   "website": "https://reindeer.ai",
@@ -158387,6 +158387,17 @@
   "one_liner": "Reindeer is an enterprise agentic-AI platform that turns existing operations into AI agents to automate high-volume back-office workflows.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/reindeer.ai"
+ },
+ {
+  "slug": "tryreindeer.com",
+  "name": "Reindeer",
+  "website": "https://tryreindeer.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI-powered IDE for databases: generates, autocompletes, and fixes SQL.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/tryreindeer.com"
  },
  {
   "slug": "reinforcelabs.ai",
@@ -162019,17 +162030,6 @@
   "presentofai_url": "https://presentofai.com/companies/safurai.com"
  },
  {
-  "slug": "sagarpg.io",
-  "name": "Saga",
-  "website": "https://sagarpg.io",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Saga is a web application that allows users to create and play text-based adventures with AI-enhanced characters",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/sagarpg.io"
- },
- {
   "slug": "saga.so",
   "name": "Saga",
   "website": "https://saga.so",
@@ -162039,6 +162039,17 @@
   "one_liner": "Saga AI is a comprehensive workspace and productivity tool utilized by individuals and teams to organize notes, documents, and tasks with the help of AI technology.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/saga.so"
+ },
+ {
+  "slug": "sagarpg.io",
+  "name": "Saga",
+  "website": "https://sagarpg.io",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Saga is a web application that allows users to create and play text-based adventures with AI-enhanced characters",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/sagarpg.io"
  },
  {
   "slug": "sagemode.ai",
@@ -163834,17 +163845,6 @@
   "presentofai_url": "https://presentofai.com/companies/seedances3.com"
  },
  {
-  "slug": "seedanceai.ai",
-  "name": "Seedance AI",
-  "website": "https://seedanceai.ai",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "ByteDance's AI video generator for multi-shot, cinematic videos.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/seedanceai.ai"
- },
- {
   "slug": "seedance.one",
   "name": "Seedance AI",
   "website": "https://seedance.one",
@@ -163854,6 +163854,17 @@
   "one_liner": "Seedance AI Video Generator: Outperform Veo 3 with ByteDance's AI",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/seedance.one"
+ },
+ {
+  "slug": "seedanceai.ai",
+  "name": "Seedance AI",
+  "website": "https://seedanceai.ai",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "ByteDance's AI video generator for multi-shot, cinematic videos.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/seedanceai.ai"
  },
  {
   "slug": "seedance2ai.io",
@@ -168949,17 +168960,6 @@
   "presentofai_url": "https://presentofai.com/companies/spice.ai"
  },
  {
-  "slug": "spicyai.net",
-  "name": "SpicyChat",
-  "website": "https://spicyai.net",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI platform for creating and chatting with virtual companions.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/spicyai.net"
- },
- {
   "slug": "spicychat.ai",
   "name": "SpicyChat",
   "website": "https://spicychat.ai",
@@ -168969,6 +168969,17 @@
   "one_liner": "SpicyChat is an AI character roleplay platform (18+) with thousands of community characters and uncensored chat.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/spicychat.ai"
+ },
+ {
+  "slug": "spicyai.net",
+  "name": "SpicyChat",
+  "website": "https://spicyai.net",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI platform for creating and chatting with virtual companions.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/spicyai.net"
  },
  {
   "slug": "spikapp.com",
@@ -169961,17 +169972,6 @@
   "presentofai_url": "https://presentofai.com/companies/stepshot.app"
  },
  {
-  "slug": "steve.com",
-  "name": "Steve AI",
-  "website": "https://steve.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Steve AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/steve.com"
- },
- {
   "slug": "steve.ai",
   "name": "Steve AI",
   "website": "https://steve.ai",
@@ -169981,6 +169981,17 @@
   "one_liner": "Steve.ai offers a comprehensive suite of tools to create a variety of videos using AI technology.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/steve.ai"
+ },
+ {
+  "slug": "steve.com",
+  "name": "Steve AI",
+  "website": "https://steve.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Steve AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/steve.com"
  },
  {
   "slug": "howtoleverageai.com",
@@ -173613,17 +173624,6 @@
   "presentofai_url": "https://presentofai.com/companies/talosml.com"
  },
  {
-  "slug": "talpasearch.com",
-  "name": "Talpa",
-  "website": "https://talpasearch.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "Discover books effortlessly with Talpa, the AI book search engine.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/talpasearch.com"
- },
- {
   "slug": "talpa.ai",
   "name": "Talpa",
   "website": "https://talpa.ai",
@@ -173633,6 +173633,17 @@
   "one_liner": "Talpa is an innovative book search tool, leveraging authoritative library data and advanced AI from Anthropic and OpenAI to provide accurate and reliable search results.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/talpa.ai"
+ },
+ {
+  "slug": "talpasearch.com",
+  "name": "Talpa",
+  "website": "https://talpasearch.com",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "Discover books effortlessly with Talpa, the AI book search engine.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/talpasearch.com"
  },
  {
   "slug": "tamamons.com",
@@ -174416,17 +174427,6 @@
   "presentofai_url": "https://presentofai.com/companies/templeapp.ai"
  },
  {
-  "slug": "seutempo.com",
-  "name": "Tempo",
-  "website": "https://www.seutempo.com/",
-  "sector": "Consumer and media",
-  "country": "Brazil",
-  "founded": null,
-  "one_liner": "Personal assistant handling scheduling, travel, reservations, gifts and payments",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/seutempo.com"
- },
- {
   "slug": "tempo.new",
   "name": "Tempo",
   "website": "https://www.tempo.new",
@@ -174436,6 +174436,17 @@
   "one_liner": "Visual Editor for React, powered by AI",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/tempo.new"
+ },
+ {
+  "slug": "seutempo.com",
+  "name": "Tempo",
+  "website": "https://www.seutempo.com/",
+  "sector": "Consumer and media",
+  "country": "Brazil",
+  "founded": null,
+  "one_liner": "Personal assistant handling scheduling, travel, reservations, gifts and payments",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/seutempo.com"
  },
  {
   "slug": "temporal.io",
@@ -176561,17 +176572,6 @@
   "presentofai_url": "https://presentofai.com/companies/toffeeam.com"
  },
  {
-  "slug": "gotofu.com",
-  "name": "Tofu",
-  "website": "https://gotofu.com",
-  "sector": "Finance and insurance",
-  "country": null,
-  "founded": null,
-  "one_liner": "AI document processing tool for accounting firms to extract data from invoices, receipts, and bank statements.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/gotofu.com"
- },
- {
   "slug": "tofuhq.com",
   "name": "Tofu",
   "website": "https://tofuhq.com",
@@ -176581,6 +176581,17 @@
   "one_liner": "AI-powered platform for personalized B2B marketing and content automation.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/tofuhq.com"
+ },
+ {
+  "slug": "gotofu.com",
+  "name": "Tofu",
+  "website": "https://gotofu.com",
+  "sector": "Finance and insurance",
+  "country": null,
+  "founded": null,
+  "one_liner": "AI document processing tool for accounting firms to extract data from invoices, receipts, and bank statements.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/gotofu.com"
  },
  {
   "slug": "tohju.com",
@@ -177694,17 +177705,6 @@
   "presentofai_url": "https://presentofai.com/companies/trinio.io"
  },
  {
-  "slug": "trinka.ai",
-  "name": "Trinka AI",
-  "website": "https://trinka.ai",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "Trinka AI is an advanced grammar checker specifically designed for academic and professional writing.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/trinka.ai"
- },
- {
   "slug": "trinka.com",
   "name": "Trinka AI",
   "website": "https://trinka.com",
@@ -177714,6 +177714,17 @@
   "one_liner": "Trinka AI: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/trinka.com"
+ },
+ {
+  "slug": "trinka.ai",
+  "name": "Trinka AI",
+  "website": "https://trinka.ai",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "Trinka AI is an advanced grammar checker specifically designed for academic and professional writing.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/trinka.ai"
  },
  {
   "slug": "trio.so",
@@ -179003,28 +179014,6 @@
   "presentofai_url": "https://presentofai.com/companies/upward.jp"
  },
  {
-  "slug": "aminer.cn",
-  "name": "URL",
-  "website": "https://aminer.cn",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "AMiner | AI-powered academic research and tech intelligence platform providing paper search, patent search, literature tracking, and scholar profiling | | Free",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/aminer.cn"
- },
- {
-  "slug": "benchgecko.ai",
-  "name": "URL",
-  "website": "https://benchgecko.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "BenchGecko|The data layer of the AI economy, an independent AI model benchmark leaderboard with cross-provider pricing comparison across hundreds of providers.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/benchgecko.ai"
- },
- {
   "slug": "autodl.com",
   "name": "URL",
   "website": "https://autodl.com",
@@ -179034,6 +179023,17 @@
   "one_liner": "AutoDL | Chinese GPU compute rental cloud: rent an NVIDIA or domestic accelerator by the hour with pre-built PyTorch, CUDA, LLaMA-Factory and ComfyUI images, browser JupyterLab, SSH and remote IDE a",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/autodl.com"
+ },
+ {
+  "slug": "aminer.cn",
+  "name": "URL",
+  "website": "https://aminer.cn",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "AMiner | AI-powered academic research and tech intelligence platform providing paper search, patent search, literature tracking, and scholar profiling | | Free",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/aminer.cn"
  },
  {
   "slug": "dola.com",
@@ -179047,6 +179047,17 @@
   "presentofai_url": "https://presentofai.com/companies/dola.com"
  },
  {
+  "slug": "benchgecko.ai",
+  "name": "URL",
+  "website": "https://benchgecko.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "BenchGecko|The data layer of the AI economy, an independent AI model benchmark leaderboard with cross-provider pricing comparison across hundreds of providers.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/benchgecko.ai"
+ },
+ {
   "slug": "explainroo.com",
   "name": "URL",
   "website": "https://explainroo.com",
@@ -179058,17 +179069,6 @@
   "presentofai_url": "https://presentofai.com/companies/explainroo.com"
  },
  {
-  "slug": "happy.engineering",
-  "name": "URL",
-  "website": "https://happy.engineering",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "Happy Coder | Mobile and Web client for Codex and Claude Code, with realtime voice, encryption and fully featured | !",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/happy.engineering"
- },
- {
   "slug": "pricepertoken.com",
   "name": "URL",
   "website": "https://pricepertoken.com",
@@ -179078,6 +179078,17 @@
   "one_liner": "Price Per Token|Compare LLM API pricing across 200+ models from OpenAI, Anthropic, Google, and more, built by Alex Ellman.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/pricepertoken.com"
+ },
+ {
+  "slug": "happy.engineering",
+  "name": "URL",
+  "website": "https://happy.engineering",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "Happy Coder | Mobile and Web client for Codex and Claude Code, with realtime voice, encryption and fully featured | !",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/happy.engineering"
  },
  {
   "slug": "modelcap.ai",
@@ -179113,15 +179124,15 @@
   "presentofai_url": "https://presentofai.com/companies/openshorts.app"
  },
  {
-  "slug": "theaggregate.ai",
+  "slug": "pentagi.com",
   "name": "URL",
-  "website": "https://theaggregate.ai",
+  "website": "https://pentagi.com",
   "sector": "AI and developer tools",
   "country": null,
   "founded": null,
-  "one_liner": "The Aggregate|A free, independent LLM leaderboard that combines public benchmark leaderboards into one daily ranking: a robust IRT model puts every model on an Elo scale with standard errors, every s",
+  "one_liner": "PentAGI | Open-source, self-hosted multi-agent system for autonomous penetration testing: give it a target and a goal; agents plan and run 20+ professional tools (nmap, Metasploit, sqlmap) in an iso",
   "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/theaggregate.ai"
+  "presentofai_url": "https://presentofai.com/companies/pentagi.com"
  },
  {
   "slug": "printingpress.dev",
@@ -179135,17 +179146,6 @@
   "presentofai_url": "https://presentofai.com/companies/printingpress.dev"
  },
  {
-  "slug": "synthid.com",
-  "name": "URL",
-  "website": "https://synthid.com",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": "SynthID Detector | Google DeepMind's official portal for verifying AI-generated media, expanded in October 2026 with OpenAI, NVIDIA and Kakao (Apple joining soon) into a cross-vendor coalition for",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/synthid.com"
- },
- {
   "slug": "llmrun.dev",
   "name": "URL",
   "website": "https://llmrun.dev",
@@ -179157,15 +179157,26 @@
   "presentofai_url": "https://presentofai.com/companies/llmrun.dev"
  },
  {
-  "slug": "pentagi.com",
+  "slug": "synthid.com",
   "name": "URL",
-  "website": "https://pentagi.com",
+  "website": "https://synthid.com",
   "sector": "AI and developer tools",
   "country": null,
   "founded": null,
-  "one_liner": "PentAGI | Open-source, self-hosted multi-agent system for autonomous penetration testing: give it a target and a goal; agents plan and run 20+ professional tools (nmap, Metasploit, sqlmap) in an iso",
+  "one_liner": "SynthID Detector | Google DeepMind's official portal for verifying AI-generated media, expanded in October 2026 with OpenAI, NVIDIA and Kakao (Apple joining soon) into a cross-vendor coalition for",
   "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/pentagi.com"
+  "presentofai_url": "https://presentofai.com/companies/synthid.com"
+ },
+ {
+  "slug": "theaggregate.ai",
+  "name": "URL",
+  "website": "https://theaggregate.ai",
+  "sector": "AI and developer tools",
+  "country": null,
+  "founded": null,
+  "one_liner": "The Aggregate|A free, independent LLM leaderboard that combines public benchmark leaderboards into one daily ranking: a robust IRT model puts every model on an Elo scale with standard errors, every s",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/theaggregate.ai"
  },
  {
   "slug": "utwin.it",
@@ -180862,17 +180873,6 @@
   "presentofai_url": "https://presentofai.com/companies/vplayed.com"
  },
  {
-  "slug": "vtex.com",
-  "name": "VTEX",
-  "website": "https://www.vtex.com/en-us",
-  "sector": "Consumer and media",
-  "country": "Brazil",
-  "founded": null,
-  "one_liner": "Modernize your stack and drive operational results with an AI-Native unified commerce solution",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/vtex.com"
- },
- {
   "slug": "newtail.com.br",
   "name": "VTEX",
   "website": "https://ads.vtex.com/",
@@ -180882,6 +180882,17 @@
   "one_liner": "AI-powered Retail Media platform for brands and retailers",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/newtail.com.br"
+ },
+ {
+  "slug": "vtex.com",
+  "name": "VTEX",
+  "website": "https://www.vtex.com/en-us",
+  "sector": "Consumer and media",
+  "country": "Brazil",
+  "founded": null,
+  "one_liner": "Modernize your stack and drive operational results with an AI-Native unified commerce solution",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/vtex.com"
  },
  {
   "slug": "vulk.dev",
@@ -181665,17 +181676,6 @@
   "presentofai_url": "https://presentofai.com/companies/ai-sdk.dev"
  },
  {
-  "slug": "datacrunch.io",
-  "name": "Verda",
-  "website": "https://verda.com/",
-  "sector": "AI and developer tools",
-  "country": "Finland",
-  "founded": null,
-  "one_liner": "Full-stack AI cloud for GPU compute, storage, and networking",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/datacrunch.io"
- },
- {
   "slug": "verda.ai",
   "name": "Verda",
   "website": "https://verda.ai/",
@@ -181685,6 +181685,17 @@
   "one_liner": "Machine-readable watermarks for AI-generated image, audio and video, built for the EU AI Act, California SB 942 and India's IT Rules",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/verda.ai"
+ },
+ {
+  "slug": "datacrunch.io",
+  "name": "Verda",
+  "website": "https://verda.com/",
+  "sector": "AI and developer tools",
+  "country": "Finland",
+  "founded": null,
+  "one_liner": "Full-stack AI cloud for GPU compute, storage, and networking",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/datacrunch.io"
  },
  {
   "slug": "verifaiaudio.com",
@@ -181973,17 +181984,6 @@
   "presentofai_url": "https://presentofai.com/companies/vica.chat"
  },
  {
-  "slug": "vibe.codes",
-  "name": "Vibe",
-  "website": "https://vibe.codes",
-  "sector": "Business software",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "Making everyone a software engineer",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/vibe.codes"
- },
- {
   "slug": "vibe.us",
   "name": "Vibe",
   "website": "https://vibe.us/",
@@ -181993,6 +181993,17 @@
   "one_liner": "Contextual AI workspace that keeps teams organized and maintains momentum",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/vibe.us"
+ },
+ {
+  "slug": "vibe.codes",
+  "name": "Vibe",
+  "website": "https://vibe.codes",
+  "sector": "Business software",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "Making everyone a software engineer",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/vibe.codes"
  },
  {
   "slug": "vibeisland.app",
@@ -182930,17 +182941,6 @@
   "presentofai_url": "https://presentofai.com/companies/viraj-aero.com"
  },
  {
-  "slug": "viralaivideomaker.com",
-  "name": "Viral Ai Video Maker",
-  "website": "https://viralaivideomaker.com",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": null,
-  "one_liner": "Viral Ai Video Maker: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/viralaivideomaker.com"
- },
- {
   "slug": "veo3video.me",
   "name": "Viral Ai Video Maker",
   "website": "https://veo3video.me",
@@ -182950,6 +182950,17 @@
   "one_liner": "AI video generator for viral social media content, fast and affordable.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/veo3video.me"
+ },
+ {
+  "slug": "viralaivideomaker.com",
+  "name": "Viral Ai Video Maker",
+  "website": "https://viralaivideomaker.com",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "Viral Ai Video Maker: pricing breakdown, free tier limits, verified user ratings, and top zero-cost alternatives.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/viralaivideomaker.com"
  },
  {
   "slug": "virlo.ai",
@@ -183788,17 +183799,6 @@
   "presentofai_url": "https://presentofai.com/companies/voiceowl.ai"
  },
  {
-  "slug": "voicepen.ai",
-  "name": "VoicePen",
-  "website": "https://voicepen.ai",
-  "sector": "Consumer and media",
-  "country": null,
-  "founded": "2023",
-  "one_liner": "VoicePen.ai is a revolutionary AI-powered solution that allows users to convert audio, video, voice memos, and websites into engaging blog posts in minutes.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/voicepen.ai"
- },
- {
   "slug": "voicepen.app",
   "name": "VoicePen",
   "website": "https://voicepen.app",
@@ -183808,6 +183808,17 @@
   "one_liner": "VoicePen - Native Speech-to-Text, Clear Notes, Posts, Anything AI",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/voicepen.app"
+ },
+ {
+  "slug": "voicepen.ai",
+  "name": "VoicePen",
+  "website": "https://voicepen.ai",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": "2023",
+  "one_liner": "VoicePen.ai is a revolutionary AI-powered solution that allows users to convert audio, video, voice memos, and websites into engaging blog posts in minutes.",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/voicepen.ai"
  },
  {
   "slug": "voiceplug.ai",
@@ -185449,15 +185460,15 @@
   "presentofai_url": "https://presentofai.com/companies/webondemand.com"
  },
  {
-  "slug": "llama.app",
+  "slug": "orkas.ai",
   "name": "Website",
-  "website": "https://llama.app",
-  "sector": "Consumer and media",
+  "website": "https://orkas.ai",
+  "sector": "AI and developer tools",
   "country": null,
   "founded": null,
-  "one_liner": "llama.cpp | 🌟 Foundational open-source LLM inference engine in C/C++ (MIT), zero-dependency, CPU-first with GPU acceleration across NVIDIA/AMD/Apple/Intel/Ascend, and creator of the GGUF format nea",
+  "one_liner": ", Open-source local-first desktop workspace that runs Claude Code, Codex CLI, OpenCode, Cline, and built-in agents in parallel with shared files and approval controls.",
   "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/llama.app"
+  "presentofai_url": "https://presentofai.com/companies/orkas.ai"
  },
  {
   "slug": "skills.sh",
@@ -185471,6 +185482,17 @@
   "presentofai_url": "https://presentofai.com/companies/skills.sh"
  },
  {
+  "slug": "llama.app",
+  "name": "Website",
+  "website": "https://llama.app",
+  "sector": "Consumer and media",
+  "country": null,
+  "founded": null,
+  "one_liner": "llama.cpp | 🌟 Foundational open-source LLM inference engine in C/C++ (MIT), zero-dependency, CPU-first with GPU acceleration across NVIDIA/AMD/Apple/Intel/Ascend, and creator of the GGUF format nea",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/llama.app"
+ },
+ {
   "slug": "orchestrator.inc",
   "name": "Website",
   "website": "https://orchestrator.inc",
@@ -185480,17 +185502,6 @@
   "one_liner": "Orchestrator | Open-source (Apache-2.0) desktop app for running many coding agents in parallel.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/orchestrator.inc"
- },
- {
-  "slug": "orkas.ai",
-  "name": "Website",
-  "website": "https://orkas.ai",
-  "sector": "AI and developer tools",
-  "country": null,
-  "founded": null,
-  "one_liner": ", Open-source local-first desktop workspace that runs Claude Code, Codex CLI, OpenCode, Cline, and built-in agents in parallel with shared files and approval controls.",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/orkas.ai"
  },
  {
   "slug": "clawmetry.com",
@@ -188089,17 +188100,6 @@
   "presentofai_url": "https://presentofai.com/companies/yylo.dev"
  },
  {
-  "slug": "yaara.ai",
-  "name": "Yaara",
-  "website": "https://yaara.ai",
-  "sector": "Business software",
-  "country": null,
-  "founded": null,
-  "one_liner": "Yaara AI is a cutting-edge content generation tool that leverages artificial intelligence to create high-converting, original, and SEO-optimized copy for a variety of platforms, including ads, emails,",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/yaara.ai"
- },
- {
   "slug": "yalo.ai",
   "name": "Yalo",
   "website": "https://yalo.ai",
@@ -189662,17 +189662,6 @@
   "presentofai_url": "https://presentofai.com/companies/zoomscape.ai"
  },
  {
-  "slug": "zowie.ai",
-  "name": "Zowie",
-  "website": "https://getzowie.com/",
-  "sector": "Finance and insurance",
-  "country": "United States",
-  "founded": null,
-  "one_liner": "The AI agent platform leading enterprises trust to run in production",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/zowie.ai"
- },
- {
   "slug": "getzowie.com",
   "name": "Zowie",
   "website": "https://getzowie.com",
@@ -189682,6 +189671,17 @@
   "one_liner": "AI-powered platform for customer service automation and AI chatbots.",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/getzowie.com"
+ },
+ {
+  "slug": "zowie.ai",
+  "name": "Zowie",
+  "website": "https://getzowie.com/",
+  "sector": "Finance and insurance",
+  "country": "United States",
+  "founded": null,
+  "one_liner": "The AI agent platform leading enterprises trust to run in production",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/zowie.ai"
  },
  {
   "slug": "zozoapp.co",
@@ -195569,17 +195569,6 @@
   "presentofai_url": "https://presentofai.com/companies/wrtn.io"
  },
  {
-  "slug": "kr.rebellions.ai",
-  "name": "리벨리온",
-  "website": "https://kr.rebellions.ai/",
-  "sector": "Education",
-  "country": "South Korea",
-  "founded": null,
-  "one_liner": "리벨리온은 대규모 AI 시대에 필요한 에너지 효율성과 확장성을 갖춘 AI 전용 가속기를 개발하고 있습니다",
-  "listing_type": "directory",
-  "presentofai_url": "https://presentofai.com/companies/kr.rebellions.ai"
- },
- {
   "slug": "rebellions.ai",
   "name": "리벨리온",
   "website": "https://rebellions.ai/",
@@ -195589,6 +195578,17 @@
   "one_liner": "Rebellions, an AI accelerator startup, provides AI hardware for data centers - cards, servers, and rack-scale solutions - \balongside our proprietary full-stack soft",
   "listing_type": "directory",
   "presentofai_url": "https://presentofai.com/companies/rebellions.ai"
+ },
+ {
+  "slug": "kr.rebellions.ai",
+  "name": "리벨리온",
+  "website": "https://kr.rebellions.ai/",
+  "sector": "Education",
+  "country": "South Korea",
+  "founded": null,
+  "one_liner": "리벨리온은 대규모 AI 시대에 필요한 에너지 효율성과 확장성을 갖춘 AI 전용 가속기를 개발하고 있습니다",
+  "listing_type": "directory",
+  "presentofai_url": "https://presentofai.com/companies/kr.rebellions.ai"
  },
  {
   "slug": "realizable-ai.com",
