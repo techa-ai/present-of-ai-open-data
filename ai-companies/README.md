@@ -2,7 +2,7 @@
 
 A directory of AI companies: name, website, sector, country, year founded and a one line description, each linked to its Present of AI page.
 
-**Updated 2026-12-20 (version 2026.12.20) · 17,869 rows · CC BY 4.0**
+**Updated 2026-12-21 (version 2026.12.21) · 17,871 rows · CC BY 4.0**
 
 Maintained by [Present of AI](https://presentofai.com). Refreshed every week.
 
@@ -30,7 +30,7 @@ Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/present-of-ai-open-data/tree/main/ai-companies}},
-  note         = {CC BY 4.0. Version 2026.12.20. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.21. Accessed: YYYY-MM-DD}
 }
 ```
 
@@ -38,7 +38,7 @@ Every row has a `presentofai_url` column. Link to it when you quote a single row
 
 ## What changed this week
 
-first weekly release, 17,869 rows
+17,871 rows (was 17,869); 2 added, 0 removed
 
 ## Files
 

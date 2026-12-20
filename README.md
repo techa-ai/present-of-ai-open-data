@@ -2,13 +2,13 @@
 
 Open CC BY 4.0 datasets from [Present of AI](https://presentofai.com), refreshed every week. Also on Hugging Face under [presentofai](https://huggingface.co/presentofai).
 
-**Latest version 2026.12.20**
+**Latest version 2026.12.21**
 
 | Dataset | Rows | This week |
 |---------|------|-----------|
-| [AI Companies Directory](ai-companies/) | 17,869 | first weekly release, 17,869 rows |
-| [Open AI Jobs Snapshot](ai-jobs-snapshot/) | 13,877 | first weekly release, 13,877 rows |
-| [Gone Dark: AI Company Closures](gone-dark/) | 388 | first weekly release, 388 rows |
+| [AI Companies Directory](ai-companies/) | 17,871 | 17,871 rows (was 17,869); 2 added, 0 removed |
+| [Open AI Jobs Snapshot](ai-jobs-snapshot/) | 13,877 | 13,877 rows (was 13,877); 13,877 added, 13,877 removed; 26,313 open roles in total |
+| [Gone Dark: AI Company Closures](gone-dark/) | 388 | 388 rows (was 388); 0 added, 0 removed |
 
 The AI timeline lives in [ai-timeline-dataset](https://github.com/techa-ai/ai-timeline-dataset).
 
@@ -36,7 +36,7 @@ Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/present-of-ai-open-data}},
-  note         = {CC BY 4.0. Version 2026.12.20. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.21. Accessed: YYYY-MM-DD}
 }
 ```
 
