@@ -40,7 +40,7 @@ Every row has a `presentofai_url` column. Link to it when you quote a single row
 
 ## What changed this week
 
-first weekly release, 13,877 rows
+13,877 rows (was 13,877); 13,877 added, 13,877 removed; 26,313 open roles in total
 
 ## Files
 

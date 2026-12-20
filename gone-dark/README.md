@@ -38,7 +38,7 @@ Every row has a `presentofai_url` column. Link to it when you quote a single row
 
 ## What changed this week
 
-first weekly release, 388 rows
+388 rows (was 388); 0 added, 0 removed
 
 ## Files
 
