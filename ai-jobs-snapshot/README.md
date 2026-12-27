@@ -1,10 +1,12 @@
 # Open AI Jobs Snapshot
 
+Source: [Present of AI](https://presentofai.com) | [Dataset page](https://presentofai.com/dataset) | [AI jobs](https://presentofai.com/jobs)
+
 A weekly snapshot of open AI jobs, aggregated by company, role family and location. Counts only: no job text, no personal data.
 
-**Updated 2026-12-21 (version 2026.12.21) · 13,877 rows · CC BY 4.0**
+**Updated 2026-12-28 (version 2026.12.28) · 13,250 rows · CC BY 4.0**
 
-This snapshot covers 26,313 open roles at 2,102 companies.
+This snapshot covers 24,908 open roles at 2,049 companies.
 
 Maintained by [Present of AI](https://presentofai.com). Refreshed every week.
 
@@ -32,7 +34,7 @@ Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/present-of-ai-open-data/tree/main/ai-jobs-snapshot}},
-  note         = {CC BY 4.0. Version 2026.12.21. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.28. Accessed: YYYY-MM-DD}
 }
 ```
 
@@ -40,7 +42,7 @@ Every row has a `presentofai_url` column. Link to it when you quote a single row
 
 ## What changed this week
 
-13,877 rows (was 13,877); 13,877 added, 13,877 removed; 26,313 open roles in total
+13,250 rows (was 13,877); 13,250 added, 13,877 removed; 24,908 open roles in total
 
 ## Files
 

@@ -1,6 +1,18 @@
 [
  {
   "domain": null,
+  "company": "Waypoint",
+  "kind": "Shut down",
+  "closed_month": "2026-12",
+  "sector": "Business software",
+  "region": null,
+  "summary": "Waypoint was an AI assistant for city planners that ran GIS analysis and routine planning tasks from plain language. Its site says it is shutting down on December 23, 2026.",
+  "source_name": "Waypoint service update",
+  "evidence_url": "https://waypointtransit.com",
+  "presentofai_url": "https://presentofai.com/graveyard"
+ },
+ {
+  "domain": null,
   "company": "Quartzite",
   "kind": "Shut down",
   "closed_month": "2026-12",

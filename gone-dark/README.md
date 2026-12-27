@@ -1,8 +1,10 @@
 # Gone Dark: AI Company Closures
 
+Source: [Present of AI](https://presentofai.com) | [Dataset page](https://presentofai.com/dataset) | [Gone Dark 2026](https://presentofai.com/graveyard/2026)
+
 AI companies that have shut down or gone inactive, each with the month it closed and the evidence link. The data behind the Gone Dark 2026 AI Mortality Report.
 
-**Updated 2026-12-21 (version 2026.12.21) · 388 rows · CC BY 4.0**
+**Updated 2026-12-28 (version 2026.12.28) · 389 rows · CC BY 4.0**
 
 Maintained by [Present of AI](https://presentofai.com). Refreshed every week.
 
@@ -30,7 +32,7 @@ Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/present-of-ai-open-data/tree/main/gone-dark}},
-  note         = {CC BY 4.0. Version 2026.12.21. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.28. Accessed: YYYY-MM-DD}
 }
 ```
 
@@ -38,7 +40,7 @@ Every row has a `presentofai_url` column. Link to it when you quote a single row
 
 ## What changed this week
 
-388 rows (was 388); 0 added, 0 removed
+389 rows (was 388); 1 added, 0 removed
 
 ## Files
 

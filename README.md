@@ -1,14 +1,16 @@
 # Present of AI open data
 
+Source: [Present of AI](https://presentofai.com) | [Dataset page](https://presentofai.com/dataset) | [AI news](https://presentofai.com/news) | [AI companies](https://presentofai.com/companies) | [AI jobs](https://presentofai.com/jobs) | [Gone Dark 2026](https://presentofai.com/graveyard/2026)
+
 Open CC BY 4.0 datasets from [Present of AI](https://presentofai.com), refreshed every week. Also on Hugging Face under [presentofai](https://huggingface.co/presentofai).
 
-**Latest version 2026.12.21**
+**Latest version 2026.12.28**
 
 | Dataset | Rows | This week |
 |---------|------|-----------|
-| [AI Companies Directory](ai-companies/) | 17,871 | 17,871 rows (was 17,869); 2 added, 0 removed |
-| [Open AI Jobs Snapshot](ai-jobs-snapshot/) | 13,877 | 13,877 rows (was 13,877); 13,877 added, 13,877 removed; 26,313 open roles in total |
-| [Gone Dark: AI Company Closures](gone-dark/) | 388 | 388 rows (was 388); 0 added, 0 removed |
+| [AI Companies Directory](ai-companies/) | 17,888 | 17,888 rows (was 17,871); 18 added, 1 removed |
+| [Open AI Jobs Snapshot](ai-jobs-snapshot/) | 13,250 | 13,250 rows (was 13,877); 13,250 added, 13,877 removed; 24,908 open roles in total |
+| [Gone Dark: AI Company Closures](gone-dark/) | 389 | 389 rows (was 388); 1 added, 0 removed |
 
 The AI timeline lives in [ai-timeline-dataset](https://github.com/techa-ai/ai-timeline-dataset).
 
@@ -36,7 +38,7 @@ Data from <a href="https://presentofai.com">Present of AI</a>, CC BY 4.0
   year         = {2026},
   url          = {https://presentofai.com},
   howpublished = {\url{https://github.com/techa-ai/present-of-ai-open-data}},
-  note         = {CC BY 4.0. Version 2026.12.21. Accessed: YYYY-MM-DD}
+  note         = {CC BY 4.0. Version 2026.12.28. Accessed: YYYY-MM-DD}
 }
 ```
 
